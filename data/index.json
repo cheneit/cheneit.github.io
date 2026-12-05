@@ -66,13 +66,13 @@
             "candidateOpenAlexId": "https://openalex.org/W3199410662",
             "warnings": []
           },
-          "reviewedAt": 1796349534898
+          "reviewedAt": 1796461260346
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.488,
-          "checkedAt": 1796349534898,
+          "checkedAt": 1796461260346,
           "warnings": []
         }
       },
@@ -425,12 +425,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349536357,
+        "updatedAt": 1796461261175,
         "metadataError": "",
         "citations": {
           "count": 28,
           "source": "OpenAlex",
-          "updatedAt": 1796349536357
+          "updatedAt": 1796461261175
         },
         "pdfPages": 9,
         "historicalExtractedAt": 1787371650741,
@@ -473,8 +473,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4416591143",
             "warnings": []
           },
-          "reviewedAt": 1796349536357,
-          "autoVerifiedAt": 1796349536357
+          "reviewedAt": 1796461261175,
+          "autoVerifiedAt": 1796461261175
         },
         "backfillScan": {
           "status": "accepted",
@@ -529,14 +529,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349536357,
+          "verifiedAt": 1796461261175,
           "warnings": []
         }
       },
       "citations": {
         "count": 28,
         "source": "OpenAlex",
-        "updatedAt": 1796349536357
+        "updatedAt": 1796461261175
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -762,12 +762,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349537668,
+        "updatedAt": 1796461262007,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349537668
+          "updatedAt": 1796461262007
         },
         "pdfPages": 7,
         "historicalExtractedAt": 1787371668438,
@@ -808,8 +808,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4416581524",
             "warnings": []
           },
-          "reviewedAt": 1796349537668,
-          "autoVerifiedAt": 1796349537668
+          "reviewedAt": 1796461262007,
+          "autoVerifiedAt": 1796461262007
         },
         "backfillScan": {
           "status": "accepted",
@@ -862,14 +862,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349537668,
+          "verifiedAt": 1796461262007,
           "warnings": []
         }
       },
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349537668
+        "updatedAt": 1796461262007
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -1271,12 +1271,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349538919,
+        "updatedAt": 1796461262865,
         "metadataError": "",
         "citations": {
-          "count": 6,
+          "count": 7,
           "source": "OpenAlex",
-          "updatedAt": 1796349538919
+          "updatedAt": 1796461262865
         },
         "pdfPages": 9,
         "historicalExtractedAt": 1787371669407,
@@ -1329,8 +1329,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4392780904",
             "warnings": []
           },
-          "reviewedAt": 1796349538919,
-          "autoVerifiedAt": 1796349538919
+          "reviewedAt": 1796461262865,
+          "autoVerifiedAt": 1796461262865
         },
         "backfillScan": {
           "status": "accepted",
@@ -1395,14 +1395,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349538919,
+          "verifiedAt": 1796461262865,
           "warnings": []
         }
       },
       "citations": {
-        "count": 6,
+        "count": 7,
         "source": "OpenAlex",
-        "updatedAt": 1796349538919
+        "updatedAt": 1796461262865
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -1825,12 +1825,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349540294,
+        "updatedAt": 1796461263668,
         "metadataError": "",
         "citations": {
           "count": 15,
           "source": "OpenAlex",
-          "updatedAt": 1796349540294
+          "updatedAt": 1796461263668
         },
         "pdfPages": 9,
         "historicalExtractedAt": 1787371670525,
@@ -1879,8 +1879,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4416793689",
             "warnings": []
           },
-          "reviewedAt": 1796349540294,
-          "autoVerifiedAt": 1796349540294
+          "reviewedAt": 1796461263668,
+          "autoVerifiedAt": 1796461263668
         },
         "backfillScan": {
           "status": "accepted",
@@ -1941,14 +1941,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349540294,
+          "verifiedAt": 1796461263668,
           "warnings": []
         }
       },
       "citations": {
         "count": 15,
         "source": "OpenAlex",
-        "updatedAt": 1796349540294
+        "updatedAt": 1796461263668
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -2079,8 +2079,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7140550325",
             "warnings": []
           },
-          "reviewedAt": 1796349541762,
-          "autoVerifiedAt": 1796349541762
+          "reviewedAt": 1796461264490,
+          "autoVerifiedAt": 1796461264490
         },
         "metadataVerification": {
           "status": "verified",
@@ -2088,7 +2088,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349541762,
+          "verifiedAt": 1796461264490,
           "warnings": []
         },
         "title": "Coherent Subgap Transport in Spin-Split Josephson Junctions",
@@ -2449,12 +2449,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349541762,
+        "updatedAt": 1796461264489,
         "metadataError": "",
         "citations": {
           "count": 3,
           "source": "OpenAlex",
-          "updatedAt": 1796349541762
+          "updatedAt": 1796461264489
         }
       },
       "paperCard": {
@@ -2494,7 +2494,7 @@
       "citations": {
         "count": 3,
         "source": "OpenAlex",
-        "updatedAt": 1796349541762
+        "updatedAt": 1796461264489
       }
     },
     {
@@ -2773,12 +2773,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349543579,
+        "updatedAt": 1796461265480,
         "metadataError": "",
         "citations": {
           "count": 5,
           "source": "OpenAlex",
-          "updatedAt": 1796349543579
+          "updatedAt": 1796461265480
         },
         "pdfPages": 12,
         "historicalExtractedAt": 1787371672779,
@@ -2824,8 +2824,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4416759099",
             "warnings": []
           },
-          "reviewedAt": 1796349543579,
-          "autoVerifiedAt": 1796349543579
+          "reviewedAt": 1796461265480,
+          "autoVerifiedAt": 1796461265480
         },
         "backfillScan": {
           "status": "accepted",
@@ -2883,14 +2883,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349543579,
+          "verifiedAt": 1796461265480,
           "warnings": []
         }
       },
       "citations": {
         "count": 5,
         "source": "OpenAlex",
-        "updatedAt": 1796349543579
+        "updatedAt": 1796461265480
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -3306,12 +3306,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349545063,
+        "updatedAt": 1796461266358,
         "metadataError": "",
         "citations": {
           "count": 11,
           "source": "OpenAlex",
-          "updatedAt": 1796349545063
+          "updatedAt": 1796461266358
         },
         "pdfPages": 9,
         "historicalExtractedAt": 1787371675353,
@@ -3370,8 +3370,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4416937984",
             "warnings": []
           },
-          "reviewedAt": 1796349545063,
-          "autoVerifiedAt": 1796349545063
+          "reviewedAt": 1796461266358,
+          "autoVerifiedAt": 1796461266358
         },
         "backfillScan": {
           "status": "accepted",
@@ -3442,14 +3442,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349545063,
+          "verifiedAt": 1796461266358,
           "warnings": []
         }
       },
       "citations": {
         "count": 11,
         "source": "OpenAlex",
-        "updatedAt": 1796349545063
+        "updatedAt": 1796461266358
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -3586,13 +3586,13 @@
             "candidateOpenAlexId": "https://openalex.org/W7213328591",
             "warnings": []
           },
-          "reviewedAt": 1796349545943
+          "reviewedAt": 1796461266876
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.8009,
-          "checkedAt": 1796349545943,
+          "checkedAt": 1796461266876,
           "warnings": []
         }
       },
@@ -3876,12 +3876,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349547687,
+        "updatedAt": 1796461267917,
         "metadataError": "",
         "citations": {
           "count": 8,
           "source": "OpenAlex",
-          "updatedAt": 1796349547687
+          "updatedAt": 1796461267917
         },
         "pdfPages": 10,
         "historicalExtractedAt": 1787371682935,
@@ -3920,8 +3920,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7170198841",
             "warnings": []
           },
-          "reviewedAt": 1796349547687,
-          "autoVerifiedAt": 1796349547687
+          "reviewedAt": 1796461267917,
+          "autoVerifiedAt": 1796461267917
         },
         "backfillScan": {
           "status": "accepted",
@@ -3972,14 +3972,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349547687,
+          "verifiedAt": 1796461267917,
           "warnings": []
         }
       },
       "citations": {
         "count": 8,
         "source": "OpenAlex",
-        "updatedAt": 1796349547687
+        "updatedAt": 1796461267917
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -4254,12 +4254,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349549420,
+        "updatedAt": 1796461269018,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349549420
+          "updatedAt": 1796461269018
         },
         "pdfPages": 23,
         "historicalExtractedAt": 1787371683737,
@@ -4302,8 +4302,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7204961306",
             "warnings": []
           },
-          "reviewedAt": 1796349549420,
-          "autoVerifiedAt": 1796349549420
+          "reviewedAt": 1796461269018,
+          "autoVerifiedAt": 1796461269018
         },
         "backfillScan": {
           "status": "accepted",
@@ -4358,14 +4358,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349549420,
+          "verifiedAt": 1796461269018,
           "warnings": []
         }
       },
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349549420
+        "updatedAt": 1796461269018
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -4501,13 +4501,13 @@
             "candidateOpenAlexId": "https://openalex.org/W3106107777",
             "warnings": []
           },
-          "reviewedAt": 1796349550192
+          "reviewedAt": 1796461269502
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.4661,
-          "checkedAt": 1796349550192,
+          "checkedAt": 1796461269502,
           "warnings": []
         }
       },
@@ -4610,8 +4610,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7138933015",
             "warnings": []
           },
-          "reviewedAt": 1796349551529,
-          "autoVerifiedAt": 1796349551529
+          "reviewedAt": 1796461270427,
+          "autoVerifiedAt": 1796461270427
         },
         "metadataVerification": {
           "status": "verified",
@@ -4619,7 +4619,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349551529,
+          "verifiedAt": 1796461270427,
           "warnings": []
         },
         "title": "Positional memory of skyrmions in magnetic bilayers",
@@ -4832,12 +4832,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349551529,
+        "updatedAt": 1796461270427,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349551529
+          "updatedAt": 1796461270427
         }
       },
       "paperCard": {
@@ -4877,7 +4877,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349551529
+        "updatedAt": 1796461270427
       }
     },
     {
@@ -4941,8 +4941,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7147024411",
             "warnings": []
           },
-          "reviewedAt": 1796349552861,
-          "autoVerifiedAt": 1796349552861
+          "reviewedAt": 1796461271196,
+          "autoVerifiedAt": 1796461271196
         },
         "metadataVerification": {
           "status": "verified",
@@ -4950,7 +4950,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349552861,
+          "verifiedAt": 1796461271196,
           "warnings": []
         },
         "title": "Data for \"Quantum Coulomb drag signatures of MBSs\"",
@@ -5080,12 +5080,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349552861,
+        "updatedAt": 1796461271196,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349552861
+          "updatedAt": 1796461271196
         }
       },
       "paperCard": {
@@ -5125,7 +5125,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349552861
+        "updatedAt": 1796461271196
       }
     },
     {
@@ -5468,12 +5468,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349554690,
+        "updatedAt": 1796461272207,
         "metadataError": "",
         "citations": {
           "count": 90,
           "source": "OpenAlex",
-          "updatedAt": 1796349554690
+          "updatedAt": 1796461272207
         },
         "pdfPages": 6,
         "historicalExtractedAt": 1787371689469,
@@ -5525,8 +5525,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4415057069",
             "warnings": []
           },
-          "reviewedAt": 1796349554690,
-          "autoVerifiedAt": 1796349554690
+          "reviewedAt": 1796461272207,
+          "autoVerifiedAt": 1796461272207
         },
         "backfillScan": {
           "status": "accepted",
@@ -5590,14 +5590,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349554690,
+          "verifiedAt": 1796461272207,
           "warnings": []
         }
       },
       "citations": {
         "count": 90,
         "source": "OpenAlex",
-        "updatedAt": 1796349554690
+        "updatedAt": 1796461272207
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -5836,12 +5836,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349556648,
+        "updatedAt": 1796461273221,
         "metadataError": "",
         "citations": {
           "count": 3,
           "source": "OpenAlex",
-          "updatedAt": 1796349556648
+          "updatedAt": 1796461273221
         },
         "pdfPages": 7,
         "historicalExtractedAt": 1787371690488,
@@ -5880,8 +5880,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7136343484",
             "warnings": []
           },
-          "reviewedAt": 1796349556648,
-          "autoVerifiedAt": 1796349556648
+          "reviewedAt": 1796461273221,
+          "autoVerifiedAt": 1796461273221
         },
         "backfillScan": {
           "status": "accepted",
@@ -5932,14 +5932,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349556648,
+          "verifiedAt": 1796461273221,
           "warnings": []
         }
       },
       "citations": {
         "count": 3,
         "source": "OpenAlex",
-        "updatedAt": 1796349556648
+        "updatedAt": 1796461273221
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -6171,12 +6171,12 @@
         "matchMethod": "openalex-id-revalidated",
         "matchConfidence": 0.99,
         "matchedFromPdf": false,
-        "updatedAt": 1796349558367,
+        "updatedAt": 1796461274279,
         "metadataError": "",
         "citations": {
           "count": 3,
           "source": "OpenAlex",
-          "updatedAt": 1796349558367
+          "updatedAt": 1796461274279
         },
         "pdfPages": 9,
         "historicalExtractedAt": 1787371696930,
@@ -6219,8 +6219,8 @@
               "stored-openalex-id-author-conflict"
             ]
           },
-          "reviewedAt": 1796349558367,
-          "autoVerifiedAt": 1796349558367
+          "reviewedAt": 1796461274279,
+          "autoVerifiedAt": 1796461274279
         },
         "backfillScan": {
           "status": "accepted",
@@ -6275,7 +6275,7 @@
           "confidence": 0.99,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349558367,
+          "verifiedAt": 1796461274279,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "stored-openalex-id-author-conflict"
@@ -6285,7 +6285,7 @@
       "citations": {
         "count": 3,
         "source": "OpenAlex",
-        "updatedAt": 1796349558367
+        "updatedAt": 1796461274279
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -6510,12 +6510,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349559717,
+        "updatedAt": 1796461275073,
         "metadataError": "",
         "citations": {
           "count": 4,
           "source": "OpenAlex",
-          "updatedAt": 1796349559717
+          "updatedAt": 1796461275073
         },
         "pdfPages": 11,
         "historicalExtractedAt": 1787371697830,
@@ -6554,8 +6554,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4416389612",
             "warnings": []
           },
-          "reviewedAt": 1796349559717,
-          "autoVerifiedAt": 1796349559717
+          "reviewedAt": 1796461275073,
+          "autoVerifiedAt": 1796461275073
         },
         "backfillScan": {
           "status": "accepted",
@@ -6606,14 +6606,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349559717,
+          "verifiedAt": 1796461275073,
           "warnings": []
         }
       },
       "citations": {
         "count": 4,
         "source": "OpenAlex",
-        "updatedAt": 1796349559717
+        "updatedAt": 1796461275073
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -6951,12 +6951,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349561874,
+        "updatedAt": 1796461276310,
         "metadataError": "",
         "citations": {
           "count": 10,
           "source": "OpenAlex",
-          "updatedAt": 1796349561874
+          "updatedAt": 1796461276310
         },
         "pdfPages": 23,
         "historicalExtractedAt": 1787371700305,
@@ -6996,8 +6996,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7160439739",
             "warnings": []
           },
-          "reviewedAt": 1796349561874,
-          "autoVerifiedAt": 1796349561874
+          "reviewedAt": 1796461276310,
+          "autoVerifiedAt": 1796461276310
         },
         "backfillScan": {
           "status": "accepted",
@@ -7049,14 +7049,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349561874,
+          "verifiedAt": 1796461276310,
           "warnings": []
         }
       },
       "citations": {
         "count": 10,
         "source": "OpenAlex",
-        "updatedAt": 1796349561874
+        "updatedAt": 1796461276310
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -7490,12 +7490,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349563682,
+        "updatedAt": 1796461277342,
         "metadataError": "",
         "citations": {
           "count": 21,
           "source": "OpenAlex",
-          "updatedAt": 1796349563682
+          "updatedAt": 1796461277342
         },
         "pdfPages": 20,
         "historicalExtractedAt": 1787371701670,
@@ -7543,8 +7543,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7140123312",
             "warnings": []
           },
-          "reviewedAt": 1796349563682,
-          "autoVerifiedAt": 1796349563682
+          "reviewedAt": 1796461277342,
+          "autoVerifiedAt": 1796461277342
         },
         "backfillScan": {
           "status": "accepted",
@@ -7604,14 +7604,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349563682,
+          "verifiedAt": 1796461277342,
           "warnings": []
         }
       },
       "citations": {
         "count": 21,
         "source": "OpenAlex",
-        "updatedAt": 1796349563682
+        "updatedAt": 1796461277342
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -7739,13 +7739,13 @@
             "candidateOpenAlexId": "https://openalex.org/W4416065714",
             "warnings": []
           },
-          "reviewedAt": 1796349564385
+          "reviewedAt": 1796461277783
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.4413,
-          "checkedAt": 1796349564385,
+          "checkedAt": 1796461277783,
           "warnings": []
         }
       },
@@ -7974,12 +7974,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349566509,
+        "updatedAt": 1796461278890,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349566509
+          "updatedAt": 1796461278890
         },
         "pdfPages": 6,
         "historicalExtractedAt": 1787371704063,
@@ -8022,8 +8022,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7202126296",
             "warnings": []
           },
-          "reviewedAt": 1796349566509,
-          "autoVerifiedAt": 1796349566509
+          "reviewedAt": 1796461278890,
+          "autoVerifiedAt": 1796461278890
         },
         "backfillScan": {
           "status": "accepted",
@@ -8078,14 +8078,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349566509,
+          "verifiedAt": 1796461278890,
           "warnings": []
         }
       },
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349566509
+        "updatedAt": 1796461278890
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -8497,12 +8497,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349567896,
+        "updatedAt": 1796461279776,
         "metadataError": "",
         "citations": {
           "count": 68,
           "source": "OpenAlex",
-          "updatedAt": 1796349567896
+          "updatedAt": 1796461279776
         },
         "pdfPages": 22,
         "historicalExtractedAt": 1787371705182,
@@ -8554,8 +8554,8 @@
             "candidateOpenAlexId": "https://openalex.org/W3198843094",
             "warnings": []
           },
-          "reviewedAt": 1796349567896,
-          "autoVerifiedAt": 1796349567896
+          "reviewedAt": 1796461279776,
+          "autoVerifiedAt": 1796461279776
         },
         "backfillScan": {
           "status": "accepted",
@@ -8619,14 +8619,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349567896,
+          "verifiedAt": 1796461279776,
           "warnings": []
         }
       },
       "citations": {
         "count": 68,
         "source": "OpenAlex",
-        "updatedAt": 1796349567896
+        "updatedAt": 1796461279776
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -8950,12 +8950,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349569201,
+        "updatedAt": 1796461280716,
         "metadataError": "",
         "citations": {
           "count": 59,
           "source": "OpenAlex",
-          "updatedAt": 1796349569201
+          "updatedAt": 1796461280716
         },
         "pdfPages": 13,
         "historicalExtractedAt": 1787371710245,
@@ -9005,8 +9005,8 @@
             "candidateOpenAlexId": "https://openalex.org/W2972810264",
             "warnings": []
           },
-          "reviewedAt": 1796349569202,
-          "autoVerifiedAt": 1796349569202
+          "reviewedAt": 1796461280716,
+          "autoVerifiedAt": 1796461280716
         },
         "backfillScan": {
           "status": "accepted",
@@ -9068,14 +9068,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349569202,
+          "verifiedAt": 1796461280716,
           "warnings": []
         }
       },
       "citations": {
         "count": 59,
         "source": "OpenAlex",
-        "updatedAt": 1796349569201
+        "updatedAt": 1796461280716
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -9412,12 +9412,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349570525,
+        "updatedAt": 1796461281442,
         "metadataError": "",
         "citations": {
           "count": 76,
           "source": "OpenAlex",
-          "updatedAt": 1796349570525
+          "updatedAt": 1796461281442
         },
         "pdfPages": 21,
         "historicalExtractedAt": 1787387742143,
@@ -9467,8 +9467,8 @@
             "candidateOpenAlexId": "https://openalex.org/W3122224748",
             "warnings": []
           },
-          "reviewedAt": 1796349570525,
-          "autoVerifiedAt": 1796349570525
+          "reviewedAt": 1796461281443,
+          "autoVerifiedAt": 1796461281443
         },
         "backfillScan": {
           "status": "accepted",
@@ -9530,14 +9530,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349570525,
+          "verifiedAt": 1796461281443,
           "warnings": []
         }
       },
       "citations": {
         "count": 76,
         "source": "OpenAlex",
-        "updatedAt": 1796349570525
+        "updatedAt": 1796461281442
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -9926,12 +9926,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349571925,
+        "updatedAt": 1796461282147,
         "metadataError": "",
         "citations": {
           "count": 334,
           "source": "OpenAlex",
-          "updatedAt": 1796349571925
+          "updatedAt": 1796461282147
         },
         "pdfPages": 19,
         "historicalExtractedAt": 1787387742645,
@@ -9981,8 +9981,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4408407144",
             "warnings": []
           },
-          "reviewedAt": 1796349571925,
-          "autoVerifiedAt": 1796349571925
+          "reviewedAt": 1796461282147,
+          "autoVerifiedAt": 1796461282147
         },
         "backfillScan": {
           "status": "accepted",
@@ -10044,14 +10044,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349571925,
+          "verifiedAt": 1796461282147,
           "warnings": []
         }
       },
       "citations": {
         "count": 334,
         "source": "OpenAlex",
-        "updatedAt": 1796349571925
+        "updatedAt": 1796461282147
       },
       "groups": [],
       "paperCard": {
@@ -10185,13 +10185,13 @@
             "candidateOpenAlexId": "https://openalex.org/W7131221349",
             "warnings": []
           },
-          "reviewedAt": 1796349573029
+          "reviewedAt": 1796461282736
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.855,
-          "checkedAt": 1796349573029,
+          "checkedAt": 1796461282736,
           "warnings": []
         },
         "title": "Anisotropic transport in ballistic bilayer graphene cavities",
@@ -10486,13 +10486,13 @@
             "candidateOpenAlexId": "https://openalex.org/W4417297094",
             "warnings": []
           },
-          "reviewedAt": 1796349573707
+          "reviewedAt": 1796461283096
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.7067,
-          "checkedAt": 1796349573707,
+          "checkedAt": 1796461283096,
           "warnings": []
         }
       },
@@ -10601,13 +10601,13 @@
             "candidateOpenAlexId": "https://openalex.org/W1978887282",
             "warnings": []
           },
-          "reviewedAt": 1796349574596
+          "reviewedAt": 1796461283521
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.5988,
-          "checkedAt": 1796349574596,
+          "checkedAt": 1796461283521,
           "warnings": []
         }
       },
@@ -10735,13 +10735,13 @@
             "candidateOpenAlexId": "https://openalex.org/W4416665533",
             "warnings": []
           },
-          "reviewedAt": 1796349575369
+          "reviewedAt": 1796461283945
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.68,
-          "checkedAt": 1796349575369,
+          "checkedAt": 1796461283945,
           "warnings": []
         }
       },
@@ -11081,12 +11081,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349577133,
+        "updatedAt": 1796461284996,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349577133
+          "updatedAt": 1796461284996
         },
         "pdfPages": 12,
         "historicalExtractedAt": 1787387747138,
@@ -11127,8 +11127,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7169628954",
             "warnings": []
           },
-          "reviewedAt": 1796349577133,
-          "autoVerifiedAt": 1796349577133
+          "reviewedAt": 1796461284996,
+          "autoVerifiedAt": 1796461284996
         },
         "backfillScan": {
           "status": "accepted",
@@ -11181,14 +11181,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349577133,
+          "verifiedAt": 1796461284996,
           "warnings": []
         }
       },
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349577133
+        "updatedAt": 1796461284996
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -11552,12 +11552,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349578934,
+        "updatedAt": 1796461285995,
         "metadataError": "",
         "citations": {
           "count": 53,
           "source": "OpenAlex",
-          "updatedAt": 1796349578934
+          "updatedAt": 1796461285995
         },
         "pdfPages": 7,
         "historicalExtractedAt": 1787387747599,
@@ -11606,8 +11606,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4417356745",
             "warnings": []
           },
-          "reviewedAt": 1796349578934,
-          "autoVerifiedAt": 1796349578934
+          "reviewedAt": 1796461285995,
+          "autoVerifiedAt": 1796461285995
         },
         "backfillScan": {
           "status": "accepted",
@@ -11668,14 +11668,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349578934,
+          "verifiedAt": 1796461285995,
           "warnings": []
         }
       },
       "citations": {
         "count": 53,
         "source": "OpenAlex",
-        "updatedAt": 1796349578934
+        "updatedAt": 1796461285995
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -11982,12 +11982,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349580181,
+        "updatedAt": 1796461286752,
         "metadataError": "",
         "citations": {
           "count": 33,
           "source": "OpenAlex",
-          "updatedAt": 1796349580181
+          "updatedAt": 1796461286752
         },
         "pdfPages": 8,
         "historicalExtractedAt": 1787387748371,
@@ -12030,8 +12030,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4366742190",
             "warnings": []
           },
-          "reviewedAt": 1796349580181,
-          "autoVerifiedAt": 1796349580181
+          "reviewedAt": 1796461286752,
+          "autoVerifiedAt": 1796461286752
         },
         "backfillScan": {
           "status": "accepted",
@@ -12086,14 +12086,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349580181,
+          "verifiedAt": 1796461286752,
           "warnings": []
         }
       },
       "citations": {
         "count": 33,
         "source": "OpenAlex",
-        "updatedAt": 1796349580181
+        "updatedAt": 1796461286752
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -12421,12 +12421,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349581509,
+        "updatedAt": 1796461287632,
         "metadataError": "",
         "citations": {
           "count": 71,
           "source": "OpenAlex",
-          "updatedAt": 1796349581509
+          "updatedAt": 1796461287632
         },
         "pdfPages": 8,
         "historicalExtractedAt": 1787387749058,
@@ -12477,8 +12477,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4394009855",
             "warnings": []
           },
-          "reviewedAt": 1796349581509,
-          "autoVerifiedAt": 1796349581509
+          "reviewedAt": 1796461287633,
+          "autoVerifiedAt": 1796461287633
         },
         "backfillScan": {
           "status": "accepted",
@@ -12541,14 +12541,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349581509,
+          "verifiedAt": 1796461287633,
           "warnings": []
         }
       },
       "citations": {
         "count": 71,
         "source": "OpenAlex",
-        "updatedAt": 1796349581509
+        "updatedAt": 1796461287632
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -12842,12 +12842,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349582886,
+        "updatedAt": 1796461288405,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349582886
+          "updatedAt": 1796461288405
         },
         "pdfPages": 10,
         "historicalExtractedAt": 1787387749599,
@@ -12890,8 +12890,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7215126255",
             "warnings": []
           },
-          "reviewedAt": 1796349582887,
-          "autoVerifiedAt": 1796349582887
+          "reviewedAt": 1796461288405,
+          "autoVerifiedAt": 1796461288405
         },
         "backfillScan": {
           "status": "accepted",
@@ -12946,14 +12946,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349582887,
+          "verifiedAt": 1796461288405,
           "warnings": []
         }
       },
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349582886
+        "updatedAt": 1796461288405
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -13070,13 +13070,13 @@
             "candidateOpenAlexId": "https://openalex.org/W3186117096",
             "warnings": []
           },
-          "reviewedAt": 1796349583291
+          "reviewedAt": 1796461288720
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.2122,
-          "checkedAt": 1796349583291,
+          "checkedAt": 1796461288720,
           "warnings": []
         }
       },
@@ -13510,12 +13510,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349584949,
+        "updatedAt": 1796461289756,
         "metadataError": "",
         "citations": {
           "count": 13,
           "source": "OpenAlex",
-          "updatedAt": 1796349584949
+          "updatedAt": 1796461289756
         },
         "pdfPages": 17,
         "historicalExtractedAt": 1787387752020,
@@ -13560,8 +13560,8 @@
             "candidateOpenAlexId": "https://openalex.org/W2965139716",
             "warnings": []
           },
-          "reviewedAt": 1796349584949,
-          "autoVerifiedAt": 1796349584949
+          "reviewedAt": 1796461289756,
+          "autoVerifiedAt": 1796461289756
         },
         "backfillScan": {
           "status": "accepted",
@@ -13618,14 +13618,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349584949,
+          "verifiedAt": 1796461289756,
           "warnings": []
         }
       },
       "citations": {
         "count": 13,
         "source": "OpenAlex",
-        "updatedAt": 1796349584949
+        "updatedAt": 1796461289756
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -13741,8 +13741,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4417534119",
             "warnings": []
           },
-          "reviewedAt": 1796349586442,
-          "autoVerifiedAt": 1796349586442
+          "reviewedAt": 1796461290599,
+          "autoVerifiedAt": 1796461290599
         },
         "metadataVerification": {
           "status": "verified",
@@ -13750,7 +13750,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349586442,
+          "verifiedAt": 1796461290599,
           "warnings": []
         },
         "title": "Spin-dependent quasiparticle lifetimes in altermagnets",
@@ -13998,12 +13998,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349586442,
+        "updatedAt": 1796461290599,
         "metadataError": "",
         "citations": {
           "count": 7,
           "source": "OpenAlex",
-          "updatedAt": 1796349586442
+          "updatedAt": 1796461290599
         }
       },
       "paperCard": {
@@ -14043,7 +14043,7 @@
       "citations": {
         "count": 7,
         "source": "OpenAlex",
-        "updatedAt": 1796349586442
+        "updatedAt": 1796461290599
       }
     },
     {
@@ -14251,12 +14251,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349587739,
+        "updatedAt": 1796461291321,
         "metadataError": "",
         "citations": {
           "count": 24,
           "source": "OpenAlex",
-          "updatedAt": 1796349587739
+          "updatedAt": 1796461291321
         },
         "pdfPages": 10,
         "historicalExtractedAt": 1787387753582,
@@ -14297,8 +14297,8 @@
             "candidateOpenAlexId": "https://openalex.org/W3048335274",
             "warnings": []
           },
-          "reviewedAt": 1796349587739,
-          "autoVerifiedAt": 1796349587739
+          "reviewedAt": 1796461291321,
+          "autoVerifiedAt": 1796461291321
         },
         "backfillScan": {
           "status": "accepted",
@@ -14351,14 +14351,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349587739,
+          "verifiedAt": 1796461291321,
           "warnings": []
         }
       },
       "citations": {
         "count": 24,
         "source": "OpenAlex",
-        "updatedAt": 1796349587739
+        "updatedAt": 1796461291321
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -14781,12 +14781,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349589106,
+        "updatedAt": 1796461292297,
         "metadataError": "",
         "citations": {
           "count": 3,
           "source": "OpenAlex",
-          "updatedAt": 1796349589106
+          "updatedAt": 1796461292297
         },
         "pdfPages": 8,
         "historicalExtractedAt": 1787387754624,
@@ -14837,8 +14837,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4399774432",
             "warnings": []
           },
-          "reviewedAt": 1796349589106,
-          "autoVerifiedAt": 1796349589106
+          "reviewedAt": 1796461292297,
+          "autoVerifiedAt": 1796461292297
         },
         "backfillScan": {
           "status": "accepted",
@@ -14901,14 +14901,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349589106,
+          "verifiedAt": 1796461292297,
           "warnings": []
         }
       },
       "citations": {
         "count": 3,
         "source": "OpenAlex",
-        "updatedAt": 1796349589106
+        "updatedAt": 1796461292297
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -15207,12 +15207,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349590471,
+        "updatedAt": 1796461292988,
         "metadataError": "",
         "citations": {
           "count": 12,
           "source": "OpenAlex",
-          "updatedAt": 1796349590471
+          "updatedAt": 1796461292988
         },
         "pdfPages": 17,
         "historicalExtractedAt": 1787387755346,
@@ -15253,8 +15253,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4399853870",
             "warnings": []
           },
-          "reviewedAt": 1796349590472,
-          "autoVerifiedAt": 1796349590472
+          "reviewedAt": 1796461292988,
+          "autoVerifiedAt": 1796461292988
         },
         "backfillScan": {
           "status": "accepted",
@@ -15307,14 +15307,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349590472,
+          "verifiedAt": 1796461292988,
           "warnings": []
         }
       },
       "citations": {
         "count": 12,
         "source": "OpenAlex",
-        "updatedAt": 1796349590471
+        "updatedAt": 1796461292988
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -15669,12 +15669,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349591685,
+        "updatedAt": 1796461293658,
         "metadataError": "",
         "citations": {
           "count": 30,
           "source": "OpenAlex",
-          "updatedAt": 1796349591685
+          "updatedAt": 1796461293658
         },
         "pdfPages": 8,
         "historicalExtractedAt": 1787387756598,
@@ -15723,8 +15723,8 @@
             "candidateOpenAlexId": "https://openalex.org/W2339072574",
             "warnings": []
           },
-          "reviewedAt": 1796349591685,
-          "autoVerifiedAt": 1796349591685
+          "reviewedAt": 1796461293658,
+          "autoVerifiedAt": 1796461293658
         },
         "backfillScan": {
           "status": "accepted",
@@ -15785,14 +15785,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349591685,
+          "verifiedAt": 1796461293658,
           "warnings": []
         }
       },
       "citations": {
         "count": 30,
         "source": "OpenAlex",
-        "updatedAt": 1796349591685
+        "updatedAt": 1796461293658
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -16085,12 +16085,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349593119,
+        "updatedAt": 1796461294501,
         "metadataError": "",
         "citations": {
           "count": 17,
           "source": "OpenAlex",
-          "updatedAt": 1796349593119
+          "updatedAt": 1796461294501
         },
         "pdfPages": 15,
         "historicalExtractedAt": 1787387757375,
@@ -16134,8 +16134,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4399735937",
             "warnings": []
           },
-          "reviewedAt": 1796349593119,
-          "autoVerifiedAt": 1796349593119
+          "reviewedAt": 1796461294501,
+          "autoVerifiedAt": 1796461294501
         },
         "backfillScan": {
           "status": "accepted",
@@ -16191,14 +16191,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349593119,
+          "verifiedAt": 1796461294501,
           "warnings": []
         }
       },
       "citations": {
         "count": 17,
         "source": "OpenAlex",
-        "updatedAt": 1796349593119
+        "updatedAt": 1796461294501
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -16310,8 +16310,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4417283798",
             "warnings": []
           },
-          "reviewedAt": 1796349594412,
-          "autoVerifiedAt": 1796349594412
+          "reviewedAt": 1796461295252,
+          "autoVerifiedAt": 1796461295252
         },
         "metadataVerification": {
           "status": "verified",
@@ -16319,7 +16319,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349594412,
+          "verifiedAt": 1796461295252,
           "warnings": []
         },
         "title": "Braiding of Majorana zero modes in vortex cores",
@@ -16571,12 +16571,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349594412,
+        "updatedAt": 1796461295252,
         "metadataError": "",
         "citations": {
           "count": 3,
           "source": "OpenAlex",
-          "updatedAt": 1796349594412
+          "updatedAt": 1796461295252
         }
       },
       "paperCard": {
@@ -16616,7 +16616,7 @@
       "citations": {
         "count": 3,
         "source": "OpenAlex",
-        "updatedAt": 1796349594412
+        "updatedAt": 1796461295252
       }
     },
     {
@@ -16690,13 +16690,13 @@
             "candidateOpenAlexId": "https://openalex.org/W2399752528",
             "warnings": []
           },
-          "reviewedAt": 1796349595068
+          "reviewedAt": 1796461295689
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.384,
-          "checkedAt": 1796349595068,
+          "checkedAt": 1796461295689,
           "warnings": []
         }
       },
@@ -16960,12 +16960,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349597173,
+        "updatedAt": 1796461296734,
         "metadataError": "",
         "citations": {
           "count": 4,
           "source": "OpenAlex",
-          "updatedAt": 1796349597173
+          "updatedAt": 1796461296734
         },
         "pdfPages": 13,
         "historicalExtractedAt": 1787387759780,
@@ -17006,8 +17006,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7161743504",
             "warnings": []
           },
-          "reviewedAt": 1796349597173,
-          "autoVerifiedAt": 1796349597173
+          "reviewedAt": 1796461296734,
+          "autoVerifiedAt": 1796461296734
         },
         "backfillScan": {
           "status": "accepted",
@@ -17060,14 +17060,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349597173,
+          "verifiedAt": 1796461296734,
           "warnings": []
         }
       },
       "citations": {
         "count": 4,
         "source": "OpenAlex",
-        "updatedAt": 1796349597173
+        "updatedAt": 1796461296734
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -18898,12 +18898,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349598796,
+        "updatedAt": 1796461297736,
         "metadataError": "",
         "citations": {
           "count": 111,
           "source": "OpenAlex",
-          "updatedAt": 1796349598796
+          "updatedAt": 1796461297736
         },
         "pdfPages": 24,
         "historicalExtractedAt": 1787387761914,
@@ -18962,8 +18962,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4417200385",
             "warnings": []
           },
-          "reviewedAt": 1796349598796,
-          "autoVerifiedAt": 1796349598796
+          "reviewedAt": 1796461297736,
+          "autoVerifiedAt": 1796461297736
         },
         "backfillScan": {
           "status": "accepted",
@@ -19034,14 +19034,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349598796,
+          "verifiedAt": 1796461297736,
           "warnings": []
         }
       },
       "citations": {
         "count": 111,
         "source": "OpenAlex",
-        "updatedAt": 1796349598796
+        "updatedAt": 1796461297736
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -19516,12 +19516,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349599988,
+        "updatedAt": 1796461298668,
         "metadataError": "",
         "citations": {
           "count": 4,
           "source": "OpenAlex",
-          "updatedAt": 1796349599988
+          "updatedAt": 1796461298668
         },
         "pdfPages": 15,
         "historicalExtractedAt": 1787387763157,
@@ -19564,8 +19564,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4410234027",
             "warnings": []
           },
-          "reviewedAt": 1796349599988,
-          "autoVerifiedAt": 1796349599988
+          "reviewedAt": 1796461298669,
+          "autoVerifiedAt": 1796461298669
         },
         "backfillScan": {
           "status": "accepted",
@@ -19620,14 +19620,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349599988,
+          "verifiedAt": 1796461298669,
           "warnings": []
         }
       },
       "citations": {
         "count": 4,
         "source": "OpenAlex",
-        "updatedAt": 1796349599988
+        "updatedAt": 1796461298668
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -19910,12 +19910,12 @@
         "matchMethod": "doi-query",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349601243,
+        "updatedAt": 1796461299400,
         "metadataError": "",
         "citations": {
           "count": 183,
           "source": "OpenAlex",
-          "updatedAt": 1796349601243
+          "updatedAt": 1796461299400
         },
         "pdfPages": 20,
         "historicalExtractedAt": 1787387763876,
@@ -19960,8 +19960,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4403204254",
             "warnings": []
           },
-          "reviewedAt": 1796349601243,
-          "autoVerifiedAt": 1796349601243
+          "reviewedAt": 1796461299400,
+          "autoVerifiedAt": 1796461299400
         },
         "backfillScan": {
           "status": "accepted",
@@ -20018,14 +20018,14 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349601243,
+          "verifiedAt": 1796461299400,
           "warnings": []
         }
       },
       "citations": {
         "count": 183,
         "source": "OpenAlex",
-        "updatedAt": 1796349601243
+        "updatedAt": 1796461299400
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -20359,12 +20359,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349602684,
+        "updatedAt": 1796461300186,
         "metadataError": "",
         "citations": {
           "count": 10,
           "source": "OpenAlex",
-          "updatedAt": 1796349602684
+          "updatedAt": 1796461300186
         },
         "pdfPages": 9,
         "historicalExtractedAt": 1787559892507,
@@ -20405,8 +20405,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4417210531",
             "warnings": []
           },
-          "reviewedAt": 1796349602684,
-          "autoVerifiedAt": 1796349602684
+          "reviewedAt": 1796461300186,
+          "autoVerifiedAt": 1796461300186
         },
         "metadataVerification": {
           "status": "verified",
@@ -20414,7 +20414,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349602684,
+          "verifiedAt": 1796461300186,
           "warnings": []
         },
         "backfillScan": {
@@ -20430,7 +20430,7 @@
       "citations": {
         "count": 10,
         "source": "OpenAlex",
-        "updatedAt": 1796349602684
+        "updatedAt": 1796461300186
       }
     },
     {
@@ -20677,12 +20677,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349603668,
+        "updatedAt": 1796461300790,
         "metadataError": "",
         "citations": {
           "count": 92,
           "source": "OpenAlex",
-          "updatedAt": 1796349603668
+          "updatedAt": 1796461300790
         },
         "pdfPages": 13,
         "historicalExtractedAt": 1787559896201,
@@ -20721,8 +20721,8 @@
               "stored-openalex-id-title-conflict"
             ]
           },
-          "reviewedAt": 1796349603668,
-          "autoVerifiedAt": 1796349603668
+          "reviewedAt": 1796461300790,
+          "autoVerifiedAt": 1796461300790
         },
         "metadataVerification": {
           "status": "verified",
@@ -20730,7 +20730,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349603668,
+          "verifiedAt": 1796461300790,
           "warnings": [
             "stored-openalex-id-title-conflict"
           ]
@@ -20748,7 +20748,7 @@
       "citations": {
         "count": 92,
         "source": "OpenAlex",
-        "updatedAt": 1796349603668
+        "updatedAt": 1796461300790
       }
     },
     {
@@ -21011,12 +21011,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349605468,
+        "updatedAt": 1796461302013,
         "metadataError": "",
         "citations": {
           "count": 3,
           "source": "OpenAlex",
-          "updatedAt": 1796349605468
+          "updatedAt": 1796461302013
         },
         "pdfPages": 17,
         "historicalExtractedAt": 1787559902572,
@@ -21059,8 +21059,8 @@
               "stored-openalex-id-title-conflict"
             ]
           },
-          "reviewedAt": 1796349605469,
-          "autoVerifiedAt": 1796349605469
+          "reviewedAt": 1796461302013,
+          "autoVerifiedAt": 1796461302013
         },
         "metadataVerification": {
           "status": "verified",
@@ -21068,7 +21068,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349605469,
+          "verifiedAt": 1796461302013,
           "warnings": [
             "stored-openalex-id-title-conflict"
           ]
@@ -21086,7 +21086,7 @@
       "citations": {
         "count": 3,
         "source": "OpenAlex",
-        "updatedAt": 1796349605468
+        "updatedAt": 1796461302013
       }
     },
     {
@@ -21415,12 +21415,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349606678,
+        "updatedAt": 1796461302640,
         "metadataError": "",
         "citations": {
           "count": 24,
           "source": "OpenAlex",
-          "updatedAt": 1796349606678
+          "updatedAt": 1796461302640
         },
         "pdfPages": 7,
         "historicalExtractedAt": 1787559908812,
@@ -21469,8 +21469,8 @@
               "stored-openalex-id-title-conflict"
             ]
           },
-          "reviewedAt": 1796349606678,
-          "autoVerifiedAt": 1796349606678
+          "reviewedAt": 1796461302640,
+          "autoVerifiedAt": 1796461302640
         },
         "metadataVerification": {
           "status": "verified",
@@ -21478,7 +21478,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349606678,
+          "verifiedAt": 1796461302640,
           "warnings": [
             "stored-openalex-id-title-conflict"
           ]
@@ -21496,7 +21496,7 @@
       "citations": {
         "count": 24,
         "source": "OpenAlex",
-        "updatedAt": 1796349606678
+        "updatedAt": 1796461302640
       }
     },
     {
@@ -21751,12 +21751,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349608326,
+        "updatedAt": 1796461303558,
         "metadataError": "",
         "citations": {
           "count": 20,
           "source": "OpenAlex",
-          "updatedAt": 1796349608326
+          "updatedAt": 1796461303558
         },
         "pdfPages": 13,
         "historicalExtractedAt": 1787559917855,
@@ -21796,8 +21796,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4414691610",
             "warnings": []
           },
-          "reviewedAt": 1796349608326,
-          "autoVerifiedAt": 1796349608326
+          "reviewedAt": 1796461303558,
+          "autoVerifiedAt": 1796461303558
         },
         "metadataVerification": {
           "status": "verified",
@@ -21805,7 +21805,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349608326,
+          "verifiedAt": 1796461303558,
           "warnings": []
         },
         "backfillScan": {
@@ -21821,7 +21821,7 @@
       "citations": {
         "count": 20,
         "source": "OpenAlex",
-        "updatedAt": 1796349608326
+        "updatedAt": 1796461303558
       }
     },
     {
@@ -22179,12 +22179,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349609801,
+        "updatedAt": 1796461304273,
         "metadataError": "",
         "citations": {
           "count": 14,
           "source": "OpenAlex",
-          "updatedAt": 1796349609801
+          "updatedAt": 1796461304273
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -22228,8 +22228,8 @@
               "stored-openalex-id-year-conflict"
             ]
           },
-          "reviewedAt": 1796349609801,
-          "autoVerifiedAt": 1796349609801
+          "reviewedAt": 1796461304273,
+          "autoVerifiedAt": 1796461304273
         },
         "metadataVerification": {
           "status": "verified",
@@ -22237,7 +22237,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349609801,
+          "verifiedAt": 1796461304273,
           "warnings": [
             "stored-openalex-id-year-conflict"
           ]
@@ -22255,7 +22255,7 @@
       "citations": {
         "count": 14,
         "source": "OpenAlex",
-        "updatedAt": 1796349609801
+        "updatedAt": 1796461304273
       }
     },
     {
@@ -22836,12 +22836,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349611159,
+        "updatedAt": 1796461305043,
         "metadataError": "",
         "citations": {
           "count": 69,
           "source": "OpenAlex",
-          "updatedAt": 1796349611159
+          "updatedAt": 1796461305043
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -22888,8 +22888,8 @@
               "stored-openalex-id-year-conflict"
             ]
           },
-          "reviewedAt": 1796349611159,
-          "autoVerifiedAt": 1796349611159
+          "reviewedAt": 1796461305043,
+          "autoVerifiedAt": 1796461305043
         },
         "metadataVerification": {
           "status": "verified",
@@ -22897,7 +22897,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349611159,
+          "verifiedAt": 1796461305043,
           "warnings": [
             "stored-openalex-id-year-conflict"
           ]
@@ -22915,7 +22915,7 @@
       "citations": {
         "count": 69,
         "source": "OpenAlex",
-        "updatedAt": 1796349611159
+        "updatedAt": 1796461305043
       }
     },
     {
@@ -23023,8 +23023,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4416594353",
             "warnings": []
           },
-          "reviewedAt": 1796349612587,
-          "autoVerifiedAt": 1796349612587
+          "reviewedAt": 1796461305884,
+          "autoVerifiedAt": 1796461305884
         },
         "metadataVerification": {
           "status": "verified",
@@ -23032,7 +23032,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349612587,
+          "verifiedAt": 1796461305884,
           "warnings": []
         },
         "backfillScan": {
@@ -23408,18 +23408,18 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349612587,
+        "updatedAt": 1796461305884,
         "metadataError": "",
         "citations": {
           "count": 4,
           "source": "OpenAlex",
-          "updatedAt": 1796349612587
+          "updatedAt": 1796461305884
         }
       },
       "citations": {
         "count": 4,
         "source": "OpenAlex",
-        "updatedAt": 1796349612587
+        "updatedAt": 1796461305884
       }
     },
     {
@@ -24018,12 +24018,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349615028,
+        "updatedAt": 1796461306499,
         "metadataError": "",
         "citations": {
           "count": 8,
           "source": "OpenAlex",
-          "updatedAt": 1796349615028
+          "updatedAt": 1796461306499
         },
         "pdfPages": 10,
         "historicalExtractedAt": 1787559932830,
@@ -24084,8 +24084,8 @@
               "stored-openalex-id-title-conflict"
             ]
           },
-          "reviewedAt": 1796349615028,
-          "autoVerifiedAt": 1796349615028
+          "reviewedAt": 1796461306499,
+          "autoVerifiedAt": 1796461306499
         },
         "metadataVerification": {
           "status": "verified",
@@ -24093,7 +24093,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349615028,
+          "verifiedAt": 1796461306499,
           "warnings": [
             "stored-openalex-id-title-conflict"
           ]
@@ -24111,7 +24111,7 @@
       "citations": {
         "count": 8,
         "source": "OpenAlex",
-        "updatedAt": 1796349615028
+        "updatedAt": 1796461306499
       }
     },
     {
@@ -24224,8 +24224,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7117685911",
             "warnings": []
           },
-          "reviewedAt": 1796349620196,
-          "autoVerifiedAt": 1796349620196
+          "reviewedAt": 1796461307355,
+          "autoVerifiedAt": 1796461307355
         },
         "metadataVerification": {
           "status": "verified",
@@ -24233,7 +24233,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349620196,
+          "verifiedAt": 1796461307355,
           "warnings": []
         },
         "backfillScan": {
@@ -24834,18 +24834,18 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349620195,
+        "updatedAt": 1796461307355,
         "metadataError": "",
         "citations": {
           "count": 33,
           "source": "OpenAlex",
-          "updatedAt": 1796349620195
+          "updatedAt": 1796461307355
         }
       },
       "citations": {
         "count": 33,
         "source": "OpenAlex",
-        "updatedAt": 1796349620195
+        "updatedAt": 1796461307355
       }
     },
     {
@@ -24952,8 +24952,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7117973832",
             "warnings": []
           },
-          "reviewedAt": 1796349625347,
-          "autoVerifiedAt": 1796349625347
+          "reviewedAt": 1796461308058,
+          "autoVerifiedAt": 1796461308058
         },
         "metadataVerification": {
           "status": "verified",
@@ -24961,7 +24961,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349625347,
+          "verifiedAt": 1796461308058,
           "warnings": []
         },
         "backfillScan": {
@@ -25409,18 +25409,18 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349625347,
+        "updatedAt": 1796461308058,
         "metadataError": "",
         "citations": {
           "count": 21,
           "source": "OpenAlex",
-          "updatedAt": 1796349625347
+          "updatedAt": 1796461308058
         }
       },
       "citations": {
         "count": 21,
         "source": "OpenAlex",
-        "updatedAt": 1796349625347
+        "updatedAt": 1796461308058
       }
     },
     {
@@ -25800,12 +25800,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349627933,
+        "updatedAt": 1796461308790,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796349627933
+          "updatedAt": 1796461308790
         },
         "pdfPages": 11,
         "historicalExtractedAt": 1787559954067,
@@ -25852,8 +25852,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4417212300",
             "warnings": []
           },
-          "reviewedAt": 1796349627933,
-          "autoVerifiedAt": 1796349627933
+          "reviewedAt": 1796461308790,
+          "autoVerifiedAt": 1796461308790
         },
         "metadataVerification": {
           "status": "verified",
@@ -25861,7 +25861,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349627933,
+          "verifiedAt": 1796461308790,
           "warnings": []
         },
         "backfillScan": {
@@ -25877,7 +25877,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796349627933
+        "updatedAt": 1796461308790
       }
     },
     {
@@ -26188,12 +26188,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349630294,
+        "updatedAt": 1796461309632,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796349630294
+          "updatedAt": 1796461309632
         },
         "pdfPages": 15,
         "historicalExtractedAt": 1787559957277,
@@ -26234,8 +26234,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4417328042",
             "warnings": []
           },
-          "reviewedAt": 1796349630294,
-          "autoVerifiedAt": 1796349630294
+          "reviewedAt": 1796461309632,
+          "autoVerifiedAt": 1796461309632
         },
         "metadataVerification": {
           "status": "verified",
@@ -26243,7 +26243,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349630294,
+          "verifiedAt": 1796461309632,
           "warnings": []
         },
         "backfillScan": {
@@ -26259,7 +26259,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796349630294
+        "updatedAt": 1796461309632
       }
     },
     {
@@ -26851,12 +26851,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349635830,
+        "updatedAt": 1796461310493,
         "metadataError": "",
         "citations": {
           "count": 664,
           "source": "OpenAlex",
-          "updatedAt": 1796349635830
+          "updatedAt": 1796461310493
         },
         "pdfPages": 5,
         "historicalExtractedAt": 1787559965250,
@@ -26918,8 +26918,8 @@
               "stored-openalex-id-year-conflict"
             ]
           },
-          "reviewedAt": 1796349635830,
-          "autoVerifiedAt": 1796349635830
+          "reviewedAt": 1796461310494,
+          "autoVerifiedAt": 1796461310494
         },
         "metadataVerification": {
           "status": "verified",
@@ -26927,7 +26927,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349635830,
+          "verifiedAt": 1796461310494,
           "warnings": [
             "stored-openalex-id-year-conflict"
           ]
@@ -26945,7 +26945,7 @@
       "citations": {
         "count": 664,
         "source": "OpenAlex",
-        "updatedAt": 1796349635830
+        "updatedAt": 1796461310493
       }
     },
     {
@@ -27211,12 +27211,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349641017,
+        "updatedAt": 1796461311628,
         "metadataError": "",
         "citations": {
           "count": 32,
           "source": "OpenAlex",
-          "updatedAt": 1796349641017
+          "updatedAt": 1796461311628
         },
         "pdfPages": 6,
         "historicalExtractedAt": 1787559970286,
@@ -27255,8 +27255,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4417256391",
             "warnings": []
           },
-          "reviewedAt": 1796349641017,
-          "autoVerifiedAt": 1796349641017
+          "reviewedAt": 1796461311628,
+          "autoVerifiedAt": 1796461311628
         },
         "metadataVerification": {
           "status": "verified",
@@ -27264,7 +27264,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349641017,
+          "verifiedAt": 1796461311628,
           "warnings": []
         },
         "backfillScan": {
@@ -27280,7 +27280,7 @@
       "citations": {
         "count": 32,
         "source": "OpenAlex",
-        "updatedAt": 1796349641017
+        "updatedAt": 1796461311628
       }
     },
     {
@@ -27604,12 +27604,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349644214,
+        "updatedAt": 1796461312216,
         "metadataError": "",
         "citations": {
           "count": 5,
           "source": "OpenAlex",
-          "updatedAt": 1796349644214
+          "updatedAt": 1796461312216
         },
         "pdfPages": 7,
         "historicalExtractedAt": 1787559976493,
@@ -27652,8 +27652,8 @@
               "stored-openalex-id-title-conflict"
             ]
           },
-          "reviewedAt": 1796349644214,
-          "autoVerifiedAt": 1796349644214
+          "reviewedAt": 1796461312217,
+          "autoVerifiedAt": 1796461312217
         },
         "metadataVerification": {
           "status": "verified",
@@ -27661,7 +27661,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349644214,
+          "verifiedAt": 1796461312217,
           "warnings": [
             "stored-openalex-id-title-conflict"
           ]
@@ -27679,7 +27679,7 @@
       "citations": {
         "count": 5,
         "source": "OpenAlex",
-        "updatedAt": 1796349644214
+        "updatedAt": 1796461312216
       }
     },
     {
@@ -28149,12 +28149,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349647991,
+        "updatedAt": 1796461313062,
         "metadataError": "",
         "citations": {
           "count": 10,
           "source": "OpenAlex",
-          "updatedAt": 1796349647991
+          "updatedAt": 1796461313062
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -28201,8 +28201,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4416888649",
             "warnings": []
           },
-          "reviewedAt": 1796349647991,
-          "autoVerifiedAt": 1796349647991
+          "reviewedAt": 1796461313062,
+          "autoVerifiedAt": 1796461313062
         },
         "metadataVerification": {
           "status": "verified",
@@ -28210,7 +28210,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349647991,
+          "verifiedAt": 1796461313062,
           "warnings": []
         },
         "backfillScan": {
@@ -28226,7 +28226,7 @@
       "citations": {
         "count": 10,
         "source": "OpenAlex",
-        "updatedAt": 1796349647991
+        "updatedAt": 1796461313062
       }
     },
     {
@@ -28567,12 +28567,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349652672,
+        "updatedAt": 1796461313737,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349652672
+          "updatedAt": 1796461313737
         },
         "pdfPages": 11,
         "historicalExtractedAt": 1787559988636,
@@ -28621,8 +28621,8 @@
               "stored-openalex-id-title-conflict"
             ]
           },
-          "reviewedAt": 1796349652672,
-          "autoVerifiedAt": 1796349652672
+          "reviewedAt": 1796461313737,
+          "autoVerifiedAt": 1796461313737
         },
         "metadataVerification": {
           "status": "verified",
@@ -28630,7 +28630,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349652672,
+          "verifiedAt": 1796461313737,
           "warnings": [
             "stored-openalex-id-title-conflict"
           ]
@@ -28648,7 +28648,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349652672
+        "updatedAt": 1796461313737
       }
     },
     {
@@ -28930,12 +28930,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349657258,
+        "updatedAt": 1796461314476,
         "metadataError": "",
         "citations": {
           "count": 4,
           "source": "OpenAlex",
-          "updatedAt": 1796349657258
+          "updatedAt": 1796461314476
         },
         "pdfPages": 9,
         "historicalExtractedAt": 1787559995823,
@@ -28976,8 +28976,8 @@
               "stored-openalex-id-title-conflict"
             ]
           },
-          "reviewedAt": 1796349657258,
-          "autoVerifiedAt": 1796349657258
+          "reviewedAt": 1796461314476,
+          "autoVerifiedAt": 1796461314476
         },
         "metadataVerification": {
           "status": "verified",
@@ -28985,7 +28985,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349657258,
+          "verifiedAt": 1796461314476,
           "warnings": [
             "stored-openalex-id-title-conflict"
           ]
@@ -29003,7 +29003,7 @@
       "citations": {
         "count": 4,
         "source": "OpenAlex",
-        "updatedAt": 1796349657258
+        "updatedAt": 1796461314476
       }
     },
     {
@@ -29225,13 +29225,13 @@
             "candidateOpenAlexId": "https://openalex.org/W7154484690",
             "warnings": []
           },
-          "reviewedAt": 1796349659330
+          "reviewedAt": 1796461315006
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.8495,
-          "checkedAt": 1796349659330,
+          "checkedAt": 1796461315006,
           "warnings": []
         },
         "backfillScan": {
@@ -30013,12 +30013,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349662093,
+        "updatedAt": 1796461315775,
         "metadataError": "",
         "citations": {
           "count": 6,
           "source": "OpenAlex",
-          "updatedAt": 1796349662093
+          "updatedAt": 1796461315775
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -30075,8 +30075,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7123796216",
             "warnings": []
           },
-          "reviewedAt": 1796349662093,
-          "autoVerifiedAt": 1796349662093
+          "reviewedAt": 1796461315775,
+          "autoVerifiedAt": 1796461315775
         },
         "metadataVerification": {
           "status": "verified",
@@ -30084,7 +30084,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349662093,
+          "verifiedAt": 1796461315775,
           "warnings": []
         },
         "backfillScan": {
@@ -30100,7 +30100,7 @@
       "citations": {
         "count": 6,
         "source": "OpenAlex",
-        "updatedAt": 1796349662093
+        "updatedAt": 1796461315775
       }
     },
     {
@@ -30465,12 +30465,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349666849,
+        "updatedAt": 1796461316555,
         "metadataError": "",
         "citations": {
           "count": 7,
           "source": "OpenAlex",
-          "updatedAt": 1796349666849
+          "updatedAt": 1796461316555
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -30515,8 +30515,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4415344862",
             "warnings": []
           },
-          "reviewedAt": 1796349666849,
-          "autoVerifiedAt": 1796349666849
+          "reviewedAt": 1796461316556,
+          "autoVerifiedAt": 1796461316556
         },
         "metadataVerification": {
           "status": "verified",
@@ -30524,7 +30524,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349666849,
+          "verifiedAt": 1796461316556,
           "warnings": []
         },
         "backfillScan": {
@@ -30540,7 +30540,7 @@
       "citations": {
         "count": 7,
         "source": "OpenAlex",
-        "updatedAt": 1796349666849
+        "updatedAt": 1796461316555
       }
     },
     {
@@ -30639,8 +30639,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7167599879",
             "warnings": []
           },
-          "reviewedAt": 1796349671682,
-          "autoVerifiedAt": 1796349671682
+          "reviewedAt": 1796461317327,
+          "autoVerifiedAt": 1796461317327
         },
         "metadataVerification": {
           "status": "verified",
@@ -30648,7 +30648,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349671682,
+          "verifiedAt": 1796461317327,
           "warnings": []
         },
         "backfillScan": {
@@ -30893,18 +30893,18 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349671682,
+        "updatedAt": 1796461317327,
         "metadataError": "",
         "citations": {
           "count": 5,
           "source": "OpenAlex",
-          "updatedAt": 1796349671682
+          "updatedAt": 1796461317327
         }
       },
       "citations": {
         "count": 5,
         "source": "OpenAlex",
-        "updatedAt": 1796349671682
+        "updatedAt": 1796461317327
       }
     },
     {
@@ -31265,12 +31265,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349673154,
+        "updatedAt": 1796461318070,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349673154
+          "updatedAt": 1796461318070
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -31315,8 +31315,8 @@
             "candidateOpenAlexId": "https://openalex.org/W7123493760",
             "warnings": []
           },
-          "reviewedAt": 1796349673155,
-          "autoVerifiedAt": 1796349673155
+          "reviewedAt": 1796461318070,
+          "autoVerifiedAt": 1796461318070
         },
         "metadataVerification": {
           "status": "verified",
@@ -31324,7 +31324,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349673155,
+          "verifiedAt": 1796461318070,
           "warnings": []
         },
         "backfillScan": {
@@ -31340,7 +31340,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349673154
+        "updatedAt": 1796461318070
       }
     },
     {
@@ -31746,12 +31746,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349674630,
+        "updatedAt": 1796461318832,
         "metadataError": "",
         "citations": {
           "count": 10,
           "source": "OpenAlex",
-          "updatedAt": 1796349674630
+          "updatedAt": 1796461318832
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -31793,8 +31793,8 @@
               "stored-openalex-id-year-conflict"
             ]
           },
-          "reviewedAt": 1796349674630,
-          "autoVerifiedAt": 1796349674630
+          "reviewedAt": 1796461318832,
+          "autoVerifiedAt": 1796461318832
         },
         "metadataVerification": {
           "status": "verified",
@@ -31802,7 +31802,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349674630,
+          "verifiedAt": 1796461318832,
           "warnings": [
             "stored-openalex-id-year-conflict"
           ]
@@ -31820,7 +31820,7 @@
       "citations": {
         "count": 10,
         "source": "OpenAlex",
-        "updatedAt": 1796349674630
+        "updatedAt": 1796461318832
       }
     },
     {
@@ -32123,12 +32123,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349679365,
+        "updatedAt": 1796461319693,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796349679365
+          "updatedAt": 1796461319693
         },
         "pdfPages": 11,
         "historicalExtractedAt": 1787560034509,
@@ -32171,8 +32171,8 @@
             "candidateOpenAlexId": "https://openalex.org/W4414991368",
             "warnings": []
           },
-          "reviewedAt": 1796349679365,
-          "autoVerifiedAt": 1796349679365
+          "reviewedAt": 1796461319693,
+          "autoVerifiedAt": 1796461319693
         },
         "metadataVerification": {
           "status": "verified",
@@ -32180,7 +32180,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349679365,
+          "verifiedAt": 1796461319693,
           "warnings": []
         },
         "backfillScan": {
@@ -32196,7 +32196,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796349679365
+        "updatedAt": 1796461319693
       }
     },
     {
@@ -32611,12 +32611,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349683671,
+        "updatedAt": 1796461323196,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349683671
+          "updatedAt": 1796461323196
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -32667,8 +32667,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349683671,
-          "autoVerifiedAt": 1796349683671
+          "reviewedAt": 1796461323196,
+          "autoVerifiedAt": 1796461323196
         },
         "metadataVerification": {
           "status": "verified",
@@ -32676,7 +32676,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349683671,
+          "verifiedAt": 1796461323196,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -32694,7 +32694,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349683671
+        "updatedAt": 1796461323196
       }
     },
     {
@@ -32978,12 +32978,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349687754,
+        "updatedAt": 1796461326777,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349687754
+          "updatedAt": 1796461326777
         },
         "pdfPages": 7,
         "historicalExtractedAt": 1787560039897,
@@ -33028,8 +33028,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349687754,
-          "autoVerifiedAt": 1796349687754
+          "reviewedAt": 1796461326777,
+          "autoVerifiedAt": 1796461326777
         },
         "metadataVerification": {
           "status": "verified",
@@ -33037,7 +33037,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349687754,
+          "verifiedAt": 1796461326777,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -33055,7 +33055,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349687754
+        "updatedAt": 1796461326777
       }
     },
     {
@@ -33429,12 +33429,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349695158,
+        "updatedAt": 1796461333585,
         "metadataError": "",
         "citations": {
           "count": 3,
           "source": "OpenAlex",
-          "updatedAt": 1796349695158
+          "updatedAt": 1796461333585
         },
         "pdfPages": 12,
         "historicalExtractedAt": 1787560043066,
@@ -33482,8 +33482,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349695158,
-          "autoVerifiedAt": 1796349695158
+          "reviewedAt": 1796461333586,
+          "autoVerifiedAt": 1796461333586
         },
         "metadataVerification": {
           "status": "verified",
@@ -33491,7 +33491,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349695158,
+          "verifiedAt": 1796461333586,
           "warnings": [
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -33510,7 +33510,7 @@
       "citations": {
         "count": 3,
         "source": "OpenAlex",
-        "updatedAt": 1796349695158
+        "updatedAt": 1796461333585
       }
     },
     {
@@ -33880,12 +33880,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349699331,
+        "updatedAt": 1796461337141,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796349699331
+          "updatedAt": 1796461337141
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -33929,8 +33929,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349699331,
-          "autoVerifiedAt": 1796349699331
+          "reviewedAt": 1796461337141,
+          "autoVerifiedAt": 1796461337141
         },
         "metadataVerification": {
           "status": "verified",
@@ -33938,7 +33938,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349699331,
+          "verifiedAt": 1796461337141,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -33956,7 +33956,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796349699331
+        "updatedAt": 1796461337141
       }
     },
     {
@@ -34359,12 +34359,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349703775,
+        "updatedAt": 1796461340623,
         "metadataError": "",
         "citations": {
           "count": 67,
           "source": "OpenAlex",
-          "updatedAt": 1796349703775
+          "updatedAt": 1796461340623
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -34410,8 +34410,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349703775,
-          "autoVerifiedAt": 1796349703775
+          "reviewedAt": 1796461340624,
+          "autoVerifiedAt": 1796461340624
         },
         "metadataVerification": {
           "status": "verified",
@@ -34419,7 +34419,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349703775,
+          "verifiedAt": 1796461340624,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -34437,7 +34437,7 @@
       "citations": {
         "count": 67,
         "source": "OpenAlex",
-        "updatedAt": 1796349703775
+        "updatedAt": 1796461340623
       }
     },
     {
@@ -34860,12 +34860,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349711409,
+        "updatedAt": 1796461347341,
         "metadataError": "",
         "citations": {
           "count": 9,
           "source": "OpenAlex",
-          "updatedAt": 1796349711409
+          "updatedAt": 1796461347341
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -34906,8 +34906,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349711409,
-          "autoVerifiedAt": 1796349711409
+          "reviewedAt": 1796461347341,
+          "autoVerifiedAt": 1796461347341
         },
         "metadataVerification": {
           "status": "verified",
@@ -34915,7 +34915,7 @@
           "confidence": 0.995,
           "method": "doi-query",
           "stage": "index",
-          "verifiedAt": 1796349711409,
+          "verifiedAt": 1796461347341,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -34933,7 +34933,7 @@
       "citations": {
         "count": 9,
         "source": "OpenAlex",
-        "updatedAt": 1796349711409
+        "updatedAt": 1796461347341
       }
     },
     {
@@ -35348,12 +35348,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349718483,
+        "updatedAt": 1796461353773,
         "metadataError": "",
         "citations": {
           "count": 9,
           "source": "OpenAlex",
-          "updatedAt": 1796349718483
+          "updatedAt": 1796461353773
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -35408,8 +35408,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349718483,
-          "autoVerifiedAt": 1796349718483
+          "reviewedAt": 1796461353773,
+          "autoVerifiedAt": 1796461353773
         },
         "metadataVerification": {
           "status": "verified",
@@ -35417,7 +35417,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349718483,
+          "verifiedAt": 1796461353773,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -35436,7 +35436,7 @@
       "citations": {
         "count": 9,
         "source": "OpenAlex",
-        "updatedAt": 1796349718483
+        "updatedAt": 1796461353773
       }
     },
     {
@@ -35889,12 +35889,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349728892,
+        "updatedAt": 1796461363370,
         "metadataError": "",
         "citations": {
           "count": 8,
           "source": "OpenAlex",
-          "updatedAt": 1796349728892
+          "updatedAt": 1796461363370
         },
         "pdfPages": 12,
         "historicalExtractedAt": 1787560070628,
@@ -35953,8 +35953,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349728893,
-          "autoVerifiedAt": 1796349728893
+          "reviewedAt": 1796461363371,
+          "autoVerifiedAt": 1796461363371
         },
         "metadataVerification": {
           "status": "verified",
@@ -35962,7 +35962,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349728893,
+          "verifiedAt": 1796461363371,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -35982,7 +35982,7 @@
       "citations": {
         "count": 8,
         "source": "OpenAlex",
-        "updatedAt": 1796349728892
+        "updatedAt": 1796461363370
       }
     },
     {
@@ -36082,8 +36082,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349735988,
-          "autoVerifiedAt": 1796349735988
+          "reviewedAt": 1796461369840,
+          "autoVerifiedAt": 1796461369840
         },
         "metadataVerification": {
           "status": "verified",
@@ -36091,7 +36091,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349735988,
+          "verifiedAt": 1796461369840,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -36347,18 +36347,18 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349735987,
+        "updatedAt": 1796461369840,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349735987
+          "updatedAt": 1796461369840
         }
       },
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349735987
+        "updatedAt": 1796461369840
       }
     },
     {
@@ -36807,12 +36807,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349742973,
+        "updatedAt": 1796461376338,
         "metadataError": "",
         "citations": {
           "count": 5,
           "source": "OpenAlex",
-          "updatedAt": 1796349742973
+          "updatedAt": 1796461376338
         },
         "pdfPages": 10,
         "historicalExtractedAt": 1787560083907,
@@ -36864,8 +36864,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349742974,
-          "autoVerifiedAt": 1796349742974
+          "reviewedAt": 1796461376338,
+          "autoVerifiedAt": 1796461376338
         },
         "metadataVerification": {
           "status": "verified",
@@ -36873,7 +36873,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349742974,
+          "verifiedAt": 1796461376338,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -36892,7 +36892,7 @@
       "citations": {
         "count": 5,
         "source": "OpenAlex",
-        "updatedAt": 1796349742973
+        "updatedAt": 1796461376338
       }
     },
     {
@@ -36995,12 +36995,12 @@
           "warnings": []
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349753284,
+        "updatedAt": 1796461385874,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "Crossref",
-          "updatedAt": 1796349753284
+          "updatedAt": 1796461385874
         },
         "pdfPages": 9,
         "historicalExtractedAt": 1787560089051,
@@ -37019,8 +37019,8 @@
             "candidateTitle": "",
             "warnings": []
           },
-          "reviewedAt": 1796349753284,
-          "autoVerifiedAt": 1796349753284
+          "reviewedAt": 1796461385874,
+          "autoVerifiedAt": 1796461385874
         },
         "metadataVerification": {
           "status": "verified",
@@ -37028,7 +37028,7 @@
           "confidence": 0.995,
           "method": "doi-crossref",
           "stage": "index",
-          "verifiedAt": 1796349753284,
+          "verifiedAt": 1796461385874,
           "warnings": []
         },
         "backfillScan": {
@@ -37044,7 +37044,7 @@
       "citations": {
         "count": 0,
         "source": "Crossref",
-        "updatedAt": 1796349753284
+        "updatedAt": 1796461385874
       }
     },
     {
@@ -37346,13 +37346,13 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349757212
+          "reviewedAt": 1796461389330
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.7467,
-          "checkedAt": 1796349757212,
+          "checkedAt": 1796461389330,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -37615,12 +37615,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349764230,
+        "updatedAt": 1796461395818,
         "metadataError": "",
         "citations": {
           "count": 3,
           "source": "OpenAlex",
-          "updatedAt": 1796349764230
+          "updatedAt": 1796461395818
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -37661,8 +37661,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349764230,
-          "autoVerifiedAt": 1796349764230
+          "reviewedAt": 1796461395818,
+          "autoVerifiedAt": 1796461395818
         },
         "metadataVerification": {
           "status": "verified",
@@ -37670,7 +37670,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349764230,
+          "verifiedAt": 1796461395818,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -37689,7 +37689,7 @@
       "citations": {
         "count": 3,
         "source": "OpenAlex",
-        "updatedAt": 1796349764230
+        "updatedAt": 1796461395818
       }
     },
     {
@@ -38016,12 +38016,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349771220,
+        "updatedAt": 1796461402527,
         "metadataError": "",
         "citations": {
           "count": 8,
           "source": "OpenAlex",
-          "updatedAt": 1796349771220
+          "updatedAt": 1796461402527
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -38061,8 +38061,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349771221,
-          "autoVerifiedAt": 1796349771221
+          "reviewedAt": 1796461402527,
+          "autoVerifiedAt": 1796461402527
         },
         "metadataVerification": {
           "status": "verified",
@@ -38070,7 +38070,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349771221,
+          "verifiedAt": 1796461402527,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -38089,7 +38089,7 @@
       "citations": {
         "count": 8,
         "source": "OpenAlex",
-        "updatedAt": 1796349771220
+        "updatedAt": 1796461402527
       }
     },
     {
@@ -38402,12 +38402,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349778292,
+        "updatedAt": 1796461409057,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349778292
+          "updatedAt": 1796461409057
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -38452,8 +38452,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349778292,
-          "autoVerifiedAt": 1796349778292
+          "reviewedAt": 1796461409057,
+          "autoVerifiedAt": 1796461409057
         },
         "metadataVerification": {
           "status": "verified",
@@ -38461,7 +38461,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349778292,
+          "verifiedAt": 1796461409057,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -38480,7 +38480,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349778292
+        "updatedAt": 1796461409057
       }
     },
     {
@@ -38750,12 +38750,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349788501,
+        "updatedAt": 1796461418710,
         "metadataError": "",
         "citations": {
           "count": 6,
           "source": "OpenAlex",
-          "updatedAt": 1796349788501
+          "updatedAt": 1796461418710
         },
         "pdfPages": 6,
         "historicalExtractedAt": 1787560109958,
@@ -38796,8 +38796,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349788501,
-          "autoVerifiedAt": 1796349788501
+          "reviewedAt": 1796461418710,
+          "autoVerifiedAt": 1796461418710
         },
         "metadataVerification": {
           "status": "verified",
@@ -38805,7 +38805,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349788501,
+          "verifiedAt": 1796461418710,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -38825,7 +38825,7 @@
       "citations": {
         "count": 6,
         "source": "OpenAlex",
-        "updatedAt": 1796349788501
+        "updatedAt": 1796461418710
       }
     },
     {
@@ -39247,12 +39247,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349798681,
+        "updatedAt": 1796461428438,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796349798681
+          "updatedAt": 1796461428438
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -39292,8 +39292,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349798681,
-          "autoVerifiedAt": 1796349798681
+          "reviewedAt": 1796461428439,
+          "autoVerifiedAt": 1796461428439
         },
         "metadataVerification": {
           "status": "verified",
@@ -39301,7 +39301,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349798681,
+          "verifiedAt": 1796461428439,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -39320,7 +39320,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796349798681
+        "updatedAt": 1796461428438
       }
     },
     {
@@ -39813,13 +39813,13 @@
             "candidateOpenAlexId": "https://openalex.org/W7134264735",
             "warnings": []
           },
-          "reviewedAt": 1796349802852
+          "reviewedAt": 1796461432163
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.1365,
-          "checkedAt": 1796349802852,
+          "checkedAt": 1796461432163,
           "warnings": []
         },
         "backfillScan": {
@@ -39939,8 +39939,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349809724,
-          "autoVerifiedAt": 1796349809724
+          "reviewedAt": 1796461438663,
+          "autoVerifiedAt": 1796461438663
         },
         "metadataVerification": {
           "status": "verified",
@@ -39948,7 +39948,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349809724,
+          "verifiedAt": 1796461438663,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -40242,18 +40242,18 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349809724,
+        "updatedAt": 1796461438663,
         "metadataError": "",
         "citations": {
           "count": 17,
           "source": "OpenAlex",
-          "updatedAt": 1796349809724
+          "updatedAt": 1796461438663
         }
       },
       "citations": {
         "count": 17,
         "source": "OpenAlex",
-        "updatedAt": 1796349809724
+        "updatedAt": 1796461438663
       }
     },
     {
@@ -40530,12 +40530,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349816572,
+        "updatedAt": 1796461445126,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349816572
+          "updatedAt": 1796461445126
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -40575,8 +40575,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349816572,
-          "autoVerifiedAt": 1796349816572
+          "reviewedAt": 1796461445126,
+          "autoVerifiedAt": 1796461445126
         },
         "metadataVerification": {
           "status": "verified",
@@ -40584,7 +40584,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349816572,
+          "verifiedAt": 1796461445126,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -40603,7 +40603,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349816572
+        "updatedAt": 1796461445126
       }
     },
     {
@@ -40996,12 +40996,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349823461,
+        "updatedAt": 1796461451575,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796349823461
+          "updatedAt": 1796461451575
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -41047,8 +41047,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349823461,
-          "autoVerifiedAt": 1796349823461
+          "reviewedAt": 1796461451575,
+          "autoVerifiedAt": 1796461451575
         },
         "metadataVerification": {
           "status": "verified",
@@ -41056,7 +41056,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349823461,
+          "verifiedAt": 1796461451575,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -41075,7 +41075,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796349823461
+        "updatedAt": 1796461451575
       }
     },
     {
@@ -41410,12 +41410,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349833600,
+        "updatedAt": 1796461461084,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349833600
+          "updatedAt": 1796461461084
         },
         "pdfPages": 27,
         "historicalExtractedAt": 1787560144997,
@@ -41460,8 +41460,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349833600,
-          "autoVerifiedAt": 1796349833600
+          "reviewedAt": 1796461461084,
+          "autoVerifiedAt": 1796461461084
         },
         "metadataVerification": {
           "status": "verified",
@@ -41469,7 +41469,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349833600,
+          "verifiedAt": 1796461461084,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -41490,7 +41490,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349833600
+        "updatedAt": 1796461461084
       }
     },
     {
@@ -41736,12 +41736,12 @@
         "matchMethod": "openalex-id-revalidated",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349843959,
+        "updatedAt": 1796461470634,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349843959
+          "updatedAt": 1796461470634
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -41788,8 +41788,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349843959,
-          "autoVerifiedAt": 1796349843959
+          "reviewedAt": 1796461470634,
+          "autoVerifiedAt": 1796461470634
         },
         "volume": "",
         "issue": "",
@@ -41841,7 +41841,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349843959,
+          "verifiedAt": 1796461470634,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -41861,7 +41861,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349843959
+        "updatedAt": 1796461470634
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -42442,12 +42442,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349854125,
+        "updatedAt": 1796461480229,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349854125
+          "updatedAt": 1796461480229
         },
         "pdfPages": 14,
         "historicalExtractedAt": 1787560153449,
@@ -42511,8 +42511,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349854126,
-          "autoVerifiedAt": 1796349854126
+          "reviewedAt": 1796461480229,
+          "autoVerifiedAt": 1796461480229
         },
         "metadataVerification": {
           "status": "verified",
@@ -42520,7 +42520,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349854126,
+          "verifiedAt": 1796461480229,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -42541,7 +42541,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349854125
+        "updatedAt": 1796461480229
       }
     },
     {
@@ -42803,12 +42803,12 @@
         "matchMethod": "openalex-id-revalidated",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349864216,
+        "updatedAt": 1796461489753,
         "metadataError": "",
         "citations": {
           "count": 9,
           "source": "OpenAlex",
-          "updatedAt": 1796349864216
+          "updatedAt": 1796461489753
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -42853,8 +42853,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349864216,
-          "autoVerifiedAt": 1796349864216
+          "reviewedAt": 1796461489753,
+          "autoVerifiedAt": 1796461489753
         },
         "volume": "",
         "issue": "",
@@ -42904,7 +42904,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349864216,
+          "verifiedAt": 1796461489753,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -42924,7 +42924,7 @@
       "citations": {
         "count": 9,
         "source": "OpenAlex",
-        "updatedAt": 1796349864216
+        "updatedAt": 1796461489753
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -43209,12 +43209,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349874294,
+        "updatedAt": 1796461499289,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349874294
+          "updatedAt": 1796461499289
         },
         "pdfPages": 10,
         "historicalExtractedAt": 1787560157848,
@@ -43257,8 +43257,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349874294,
-          "autoVerifiedAt": 1796349874294
+          "reviewedAt": 1796461499289,
+          "autoVerifiedAt": 1796461499289
         },
         "metadataVerification": {
           "status": "verified",
@@ -43266,7 +43266,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349874294,
+          "verifiedAt": 1796461499289,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -43286,7 +43286,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349874294
+        "updatedAt": 1796461499289
       }
     },
     {
@@ -43522,12 +43522,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349884390,
+        "updatedAt": 1796461508832,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796349884390
+          "updatedAt": 1796461508832
         },
         "pdfPages": 5,
         "historicalExtractedAt": 1787560160622,
@@ -43571,8 +43571,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349884391,
-          "autoVerifiedAt": 1796349884391
+          "reviewedAt": 1796461508833,
+          "autoVerifiedAt": 1796461508833
         },
         "metadataVerification": {
           "status": "verified",
@@ -43580,7 +43580,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349884391,
+          "verifiedAt": 1796461508833,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -43601,7 +43601,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796349884390
+        "updatedAt": 1796461508832
       }
     },
     {
@@ -43701,8 +43701,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349891268,
-          "autoVerifiedAt": 1796349891268
+          "reviewedAt": 1796461515300,
+          "autoVerifiedAt": 1796461515300
         },
         "metadataVerification": {
           "status": "verified",
@@ -43710,7 +43710,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349891268,
+          "verifiedAt": 1796461515300,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -43930,18 +43930,18 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349891267,
+        "updatedAt": 1796461515300,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349891267
+          "updatedAt": 1796461515300
         }
       },
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349891267
+        "updatedAt": 1796461515300
       }
     },
     {
@@ -44277,13 +44277,13 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349895118
+          "reviewedAt": 1796461518757
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.512,
-          "checkedAt": 1796349895118,
+          "checkedAt": 1796461518757,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -44738,12 +44738,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349902030,
+        "updatedAt": 1796461525221,
         "metadataError": "",
         "citations": {
           "count": 5,
           "source": "OpenAlex",
-          "updatedAt": 1796349902030
+          "updatedAt": 1796461525221
         },
         "pdfPages": 22,
         "historicalExtractedAt": 1787560169256,
@@ -44792,8 +44792,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349902030,
-          "autoVerifiedAt": 1796349902030
+          "reviewedAt": 1796461525221,
+          "autoVerifiedAt": 1796461525221
         },
         "metadataVerification": {
           "status": "verified",
@@ -44801,7 +44801,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349902030,
+          "verifiedAt": 1796461525221,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -44821,7 +44821,7 @@
       "citations": {
         "count": 5,
         "source": "OpenAlex",
-        "updatedAt": 1796349902030
+        "updatedAt": 1796461525221
       }
     },
     {
@@ -45073,12 +45073,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349912312,
+        "updatedAt": 1796461534771,
         "metadataError": "",
         "citations": {
           "count": 611,
           "source": "OpenAlex",
-          "updatedAt": 1796349912312
+          "updatedAt": 1796461534771
         },
         "pdfPages": 6,
         "historicalExtractedAt": 1787560171977,
@@ -45125,8 +45125,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349912312,
-          "autoVerifiedAt": 1796349912312
+          "reviewedAt": 1796461534771,
+          "autoVerifiedAt": 1796461534771
         },
         "metadataVerification": {
           "status": "verified",
@@ -45134,7 +45134,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349912312,
+          "verifiedAt": 1796461534771,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "stored-openalex-id-year-conflict",
@@ -45156,7 +45156,7 @@
       "citations": {
         "count": 611,
         "source": "OpenAlex",
-        "updatedAt": 1796349912312
+        "updatedAt": 1796461534771
       }
     },
     {
@@ -45722,12 +45722,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349925848,
+        "updatedAt": 1796461547610,
         "metadataError": "",
         "citations": {
           "count": 36,
           "source": "OpenAlex",
-          "updatedAt": 1796349925848
+          "updatedAt": 1796461547610
         },
         "pdfPages": 7,
         "historicalExtractedAt": 1787560188234,
@@ -45779,8 +45779,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349925848,
-          "autoVerifiedAt": 1796349925848
+          "reviewedAt": 1796461547610,
+          "autoVerifiedAt": 1796461547610
         },
         "metadataVerification": {
           "status": "verified",
@@ -45788,7 +45788,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349925848,
+          "verifiedAt": 1796461547610,
           "warnings": [
             "stored-openalex-id-year-conflict",
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -45808,7 +45808,7 @@
       "citations": {
         "count": 36,
         "source": "OpenAlex",
-        "updatedAt": 1796349925848
+        "updatedAt": 1796461547610
       }
     },
     {
@@ -45956,12 +45956,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349932708,
+        "updatedAt": 1796461554017,
         "metadataError": "",
         "citations": {
           "count": 6,
           "source": "OpenAlex",
-          "updatedAt": 1796349932708
+          "updatedAt": 1796461554017
         },
         "pdfPages": 10,
         "historicalExtractedAt": 1787560195772,
@@ -46003,8 +46003,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349932708,
-          "autoVerifiedAt": 1796349932708
+          "reviewedAt": 1796461554017,
+          "autoVerifiedAt": 1796461554017
         },
         "metadataVerification": {
           "status": "verified",
@@ -46012,7 +46012,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349932708,
+          "verifiedAt": 1796461554017,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -46157,7 +46157,7 @@
       "citations": {
         "count": 6,
         "source": "OpenAlex",
-        "updatedAt": 1796349932708
+        "updatedAt": 1796461554017
       }
     },
     {
@@ -46329,12 +46329,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349939607,
+        "updatedAt": 1796461560517,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349939607
+          "updatedAt": 1796461560517
         },
         "pdfPages": 7,
         "historicalExtractedAt": 1787560206193,
@@ -46377,8 +46377,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349939607,
-          "autoVerifiedAt": 1796349939607
+          "reviewedAt": 1796461560517,
+          "autoVerifiedAt": 1796461560517
         },
         "metadataVerification": {
           "status": "verified",
@@ -46386,7 +46386,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349939607,
+          "verifiedAt": 1796461560517,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -46532,7 +46532,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349939607
+        "updatedAt": 1796461560517
       }
     },
     {
@@ -46900,8 +46900,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349953234,
-          "autoVerifiedAt": 1796349953234
+          "reviewedAt": 1796461573466,
+          "autoVerifiedAt": 1796461573466
         },
         "metadataVerification": {
           "status": "verified",
@@ -46909,7 +46909,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349953234,
+          "verifiedAt": 1796461573466,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -47186,18 +47186,18 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349953234,
+        "updatedAt": 1796461573466,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349953234
+          "updatedAt": 1796461573466
         }
       },
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349953234
+        "updatedAt": 1796461573466
       }
     },
     {
@@ -47410,12 +47410,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796349960083,
+        "updatedAt": 1796461579918,
         "metadataError": "",
         "citations": {
           "count": 56,
           "source": "OpenAlex",
-          "updatedAt": 1796349960083
+          "updatedAt": 1796461579918
         },
         "pdfPages": 6,
         "historicalExtractedAt": 1787560249931,
@@ -47469,8 +47469,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349960083,
-          "autoVerifiedAt": 1796349960083
+          "reviewedAt": 1796461579918,
+          "autoVerifiedAt": 1796461579918
         },
         "metadataVerification": {
           "status": "verified",
@@ -47478,7 +47478,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349960083,
+          "verifiedAt": 1796461579918,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "stored-openalex-id-year-conflict",
@@ -47624,7 +47624,7 @@
       "citations": {
         "count": 56,
         "source": "OpenAlex",
-        "updatedAt": 1796349960083
+        "updatedAt": 1796461579918
       }
     },
     {
@@ -48148,12 +48148,12 @@
         "matchMethod": "openalex-id-revalidated",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349980102,
+        "updatedAt": 1796461599140,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796349980102
+          "updatedAt": 1796461599140
         },
         "pdfPages": 15,
         "localExtractedAt": 1787549711052,
@@ -48198,8 +48198,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349980102,
-          "autoVerifiedAt": 1796349980102
+          "reviewedAt": 1796461599141,
+          "autoVerifiedAt": 1796461599141
         },
         "metadataVerification": {
           "status": "verified",
@@ -48207,7 +48207,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349980102,
+          "verifiedAt": 1796461599141,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -48327,7 +48327,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796349980102
+        "updatedAt": 1796461599140
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -48579,11 +48579,11 @@
         "matchMethod": "openalex-id-revalidated",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349990257,
+        "updatedAt": 1796461608733,
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796349990257
+          "updatedAt": 1796461608733
         },
         "pdfPages": 18,
         "localExtractedAt": 1787552339032,
@@ -48665,8 +48665,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349990257,
-          "autoVerifiedAt": 1796349990257
+          "reviewedAt": 1796461608734,
+          "autoVerifiedAt": 1796461608734
         },
         "metadataVerification": {
           "status": "verified",
@@ -48674,7 +48674,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349990257,
+          "verifiedAt": 1796461608734,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -48685,7 +48685,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796349990257
+        "updatedAt": 1796461608733
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -49024,11 +49024,11 @@
         "matchMethod": "openalex-id-revalidated",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796349997149,
+        "updatedAt": 1796461615203,
         "citations": {
           "count": 30,
           "source": "OpenAlex",
-          "updatedAt": 1796349997149
+          "updatedAt": 1796461615203
         },
         "pdfPages": 8,
         "localExtractedAt": 1787553081655,
@@ -49118,8 +49118,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796349997149,
-          "autoVerifiedAt": 1796349997149
+          "reviewedAt": 1796461615203,
+          "autoVerifiedAt": 1796461615203
         },
         "metadataVerification": {
           "status": "verified",
@@ -49127,7 +49127,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796349997149,
+          "verifiedAt": 1796461615203,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -49137,7 +49137,7 @@
       "citations": {
         "count": 30,
         "source": "OpenAlex",
-        "updatedAt": 1796349997149
+        "updatedAt": 1796461615203
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -49652,12 +49652,12 @@
         "matchMethod": "openalex-id-revalidated",
         "matchConfidence": 0.995,
         "matchedFromPdf": false,
-        "updatedAt": 1796350013744,
+        "updatedAt": 1796461631136,
         "metadataError": "",
         "citations": {
           "count": 189,
           "source": "OpenAlex",
-          "updatedAt": 1796350013744
+          "updatedAt": 1796461631136
         },
         "pdfPages": 10,
         "localExtractedAt": 1787554610752,
@@ -49750,8 +49750,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350013744,
-          "autoVerifiedAt": 1796350013744
+          "reviewedAt": 1796461631136,
+          "autoVerifiedAt": 1796461631136
         },
         "metadataVerification": {
           "status": "verified",
@@ -49759,7 +49759,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350013744,
+          "verifiedAt": 1796461631136,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -49933,7 +49933,7 @@
       "citations": {
         "count": 189,
         "source": "OpenAlex",
-        "updatedAt": 1796350013744
+        "updatedAt": 1796461631136
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -50606,11 +50606,11 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350033815,
+        "updatedAt": 1796461650260,
         "citations": {
           "count": 6,
           "source": "OpenAlex",
-          "updatedAt": 1796350033815
+          "updatedAt": 1796461650260
         },
         "pdfPages": 7,
         "localExtractedAt": 1787793685157,
@@ -50620,7 +50620,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350033815,
+          "verifiedAt": 1796461650260,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -50667,15 +50667,15 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350033815,
-          "autoVerifiedAt": 1796350033815
+          "reviewedAt": 1796461650260,
+          "autoVerifiedAt": 1796461650260
         },
         "metadataError": ""
       },
       "citations": {
         "count": 6,
         "source": "OpenAlex",
-        "updatedAt": 1796350033815
+        "updatedAt": 1796461650260
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -51414,12 +51414,12 @@
         "matchVerification": "exact-doi",
         "matchVerified": false,
         "matchedFromPdf": false,
-        "updatedAt": 1796350066886,
+        "updatedAt": 1796461681959,
         "metadataError": "",
         "citations": {
           "count": 4,
           "source": "OpenAlex",
-          "updatedAt": 1796350066886
+          "updatedAt": 1796461681959
         },
         "pdfPages": 6,
         "localExtractedAt": 1788184628815,
@@ -51429,7 +51429,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350066886,
+          "verifiedAt": 1796461681959,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -51479,8 +51479,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350066886,
-          "autoVerifiedAt": 1796350066886
+          "reviewedAt": 1796461681959,
+          "autoVerifiedAt": 1796461681959
         },
         "volume": "26",
         "issue": "35",
@@ -51621,7 +51621,7 @@
       "citations": {
         "count": 4,
         "source": "OpenAlex",
-        "updatedAt": 1796350066886
+        "updatedAt": 1796461681959
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -51952,11 +51952,11 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350073711,
+        "updatedAt": 1796461688392,
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350073711
+          "updatedAt": 1796461688392
         },
         "pdfPages": 9,
         "localExtractedAt": 1788185839561,
@@ -51966,7 +51966,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350073711,
+          "verifiedAt": 1796461688392,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -52015,15 +52015,15 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350073711,
-          "autoVerifiedAt": 1796350073711
+          "reviewedAt": 1796461688392,
+          "autoVerifiedAt": 1796461688392
         },
         "metadataError": ""
       },
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350073711
+        "updatedAt": 1796461688392
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -52494,11 +52494,11 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350090439,
+        "updatedAt": 1796461704238,
         "citations": {
           "count": 4,
           "source": "OpenAlex",
-          "updatedAt": 1796350090439
+          "updatedAt": 1796461704238
         },
         "pdfPages": 13,
         "localExtractedAt": 1788320898237,
@@ -52508,7 +52508,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350090439,
+          "verifiedAt": 1796461704238,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -52558,15 +52558,15 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350090439,
-          "autoVerifiedAt": 1796350090439
+          "reviewedAt": 1796461704238,
+          "autoVerifiedAt": 1796461704238
         },
         "metadataError": ""
       },
       "citations": {
         "count": 4,
         "source": "OpenAlex",
-        "updatedAt": 1796350090439
+        "updatedAt": 1796461704238
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -52903,11 +52903,11 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350100512,
+        "updatedAt": 1796461713739,
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796350100512
+          "updatedAt": 1796461713739
         },
         "pdfPages": 16,
         "localExtractedAt": 1788400279493,
@@ -52917,7 +52917,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350100512,
+          "verifiedAt": 1796461713740,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -52969,15 +52969,15 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350100512,
-          "autoVerifiedAt": 1796350100512
+          "reviewedAt": 1796461713740,
+          "autoVerifiedAt": 1796461713740
         },
         "metadataError": ""
       },
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796350100512
+        "updatedAt": 1796461713739
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -53833,11 +53833,11 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350127326,
+        "updatedAt": 1796461739149,
         "citations": {
           "count": 47,
           "source": "OpenAlex",
-          "updatedAt": 1796350127326
+          "updatedAt": 1796461739149
         },
         "pdfPages": 11,
         "localExtractedAt": 1789524211634,
@@ -53847,7 +53847,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350127326,
+          "verifiedAt": 1796461739150,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -53901,15 +53901,15 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350127326,
-          "autoVerifiedAt": 1796350127326
+          "reviewedAt": 1796461739150,
+          "autoVerifiedAt": 1796461739150
         },
         "metadataError": ""
       },
       "citations": {
         "count": 47,
         "source": "OpenAlex",
-        "updatedAt": 1796350127326
+        "updatedAt": 1796461739149
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -54477,12 +54477,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350141291,
+        "updatedAt": 1796461751890,
         "metadataError": "",
         "citations": {
           "count": 37,
           "source": "OpenAlex",
-          "updatedAt": 1796350141291
+          "updatedAt": 1796461751890
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -54525,8 +54525,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350141292,
-          "autoVerifiedAt": 1796350141292
+          "reviewedAt": 1796461751890,
+          "autoVerifiedAt": 1796461751890
         },
         "metadataVerification": {
           "status": "verified",
@@ -54534,7 +54534,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350141292,
+          "verifiedAt": 1796461751890,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -54544,7 +54544,7 @@
       "citations": {
         "count": 37,
         "source": "OpenAlex",
-        "updatedAt": 1796350141291
+        "updatedAt": 1796461751890
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -54859,12 +54859,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350148216,
+        "updatedAt": 1796461758353,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350148216
+          "updatedAt": 1796461758353
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -54908,8 +54908,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350148216,
-          "autoVerifiedAt": 1796350148216
+          "reviewedAt": 1796461758353,
+          "autoVerifiedAt": 1796461758353
         },
         "metadataVerification": {
           "status": "verified",
@@ -54917,7 +54917,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350148216,
+          "verifiedAt": 1796461758353,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -54927,7 +54927,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350148216
+        "updatedAt": 1796461758353
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -55415,12 +55415,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350155220,
+        "updatedAt": 1796461764773,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350155220
+          "updatedAt": 1796461764773
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -55472,8 +55472,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350155220,
-          "autoVerifiedAt": 1796350155220
+          "reviewedAt": 1796461764773,
+          "autoVerifiedAt": 1796461764773
         },
         "metadataVerification": {
           "status": "verified",
@@ -55481,7 +55481,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350155220,
+          "verifiedAt": 1796461764773,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -55491,7 +55491,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350155220
+        "updatedAt": 1796461764773
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -55841,13 +55841,13 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350159052
+          "reviewedAt": 1796461768160
         },
         "metadataVerification": {
           "status": "conflict",
           "reason": "conflict",
           "confidence": 0.594,
-          "checkedAt": 1796350159052,
+          "checkedAt": 1796461768160,
           "warnings": [
             "stored-openalex-id-title-conflict",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -56185,12 +56185,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350166023,
+        "updatedAt": 1796461774576,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796350166023
+          "updatedAt": 1796461774576
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -56232,8 +56232,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350166023,
-          "autoVerifiedAt": 1796350166023
+          "reviewedAt": 1796461774576,
+          "autoVerifiedAt": 1796461774576
         },
         "metadataVerification": {
           "status": "verified",
@@ -56241,7 +56241,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350166023,
+          "verifiedAt": 1796461774576,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -56251,7 +56251,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796350166023
+        "updatedAt": 1796461774576
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -56835,12 +56835,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350183336,
+        "updatedAt": 1796461790723,
         "metadataError": "",
         "citations": {
           "count": 23,
           "source": "OpenAlex",
-          "updatedAt": 1796350183336
+          "updatedAt": 1796461790723
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -56892,8 +56892,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350183336,
-          "autoVerifiedAt": 1796350183336
+          "reviewedAt": 1796461790723,
+          "autoVerifiedAt": 1796461790723
         },
         "metadataVerification": {
           "status": "verified",
@@ -56901,7 +56901,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350183336,
+          "verifiedAt": 1796461790723,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -56911,7 +56911,7 @@
       "citations": {
         "count": 23,
         "source": "OpenAlex",
-        "updatedAt": 1796350183336
+        "updatedAt": 1796461790723
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -57358,12 +57358,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350193671,
+        "updatedAt": 1796461800349,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350193671
+          "updatedAt": 1796461800349
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -57414,8 +57414,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350193671,
-          "autoVerifiedAt": 1796350193671
+          "reviewedAt": 1796461800349,
+          "autoVerifiedAt": 1796461800349
         },
         "metadataVerification": {
           "status": "verified",
@@ -57423,7 +57423,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350193671,
+          "verifiedAt": 1796461800349,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -57434,7 +57434,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350193671
+        "updatedAt": 1796461800349
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -57763,12 +57763,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350203890,
+        "updatedAt": 1796461810956,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350203890
+          "updatedAt": 1796461810956
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -57813,8 +57813,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350203891,
-          "autoVerifiedAt": 1796350203891
+          "reviewedAt": 1796461810956,
+          "autoVerifiedAt": 1796461810956
         },
         "metadataVerification": {
           "status": "verified",
@@ -57822,7 +57822,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350203891,
+          "verifiedAt": 1796461810956,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -57833,7 +57833,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350203890
+        "updatedAt": 1796461810956
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -58143,12 +58143,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350214249,
+        "updatedAt": 1796461820517,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350214249
+          "updatedAt": 1796461820517
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -58196,8 +58196,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350214249,
-          "autoVerifiedAt": 1796350214249
+          "reviewedAt": 1796461820517,
+          "autoVerifiedAt": 1796461820517
         },
         "metadataVerification": {
           "status": "verified",
@@ -58205,7 +58205,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350214249,
+          "verifiedAt": 1796461820517,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -58216,7 +58216,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350214249
+        "updatedAt": 1796461820517
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -58484,12 +58484,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350224673,
+        "updatedAt": 1796461830054,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796350224673
+          "updatedAt": 1796461830054
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -58530,8 +58530,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350224673,
-          "autoVerifiedAt": 1796350224673
+          "reviewedAt": 1796461830054,
+          "autoVerifiedAt": 1796461830054
         },
         "metadataVerification": {
           "status": "verified",
@@ -58539,7 +58539,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350224673,
+          "verifiedAt": 1796461830054,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -58550,7 +58550,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796350224673
+        "updatedAt": 1796461830054
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -58798,12 +58798,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350234856,
+        "updatedAt": 1796461839613,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350234856
+          "updatedAt": 1796461839613
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -58844,8 +58844,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350234856,
-          "autoVerifiedAt": 1796350234856
+          "reviewedAt": 1796461839613,
+          "autoVerifiedAt": 1796461839613
         },
         "metadataVerification": {
           "status": "verified",
@@ -58853,7 +58853,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350234856,
+          "verifiedAt": 1796461839613,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -58864,7 +58864,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350234856
+        "updatedAt": 1796461839613
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -59281,12 +59281,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350241824,
+        "updatedAt": 1796461846158,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350241824
+          "updatedAt": 1796461846158
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -59335,8 +59335,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350241824,
-          "autoVerifiedAt": 1796350241824
+          "reviewedAt": 1796461846158,
+          "autoVerifiedAt": 1796461846158
         },
         "metadataVerification": {
           "status": "verified",
@@ -59344,7 +59344,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350241824,
+          "verifiedAt": 1796461846158,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -59354,7 +59354,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350241824
+        "updatedAt": 1796461846158
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -59668,12 +59668,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350252157,
+        "updatedAt": 1796461855715,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350252157
+          "updatedAt": 1796461855715
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -59718,8 +59718,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350252157,
-          "autoVerifiedAt": 1796350252157
+          "reviewedAt": 1796461855715,
+          "autoVerifiedAt": 1796461855715
         },
         "metadataVerification": {
           "status": "verified",
@@ -59727,7 +59727,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350252157,
+          "verifiedAt": 1796461855715,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -59738,7 +59738,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350252157
+        "updatedAt": 1796461855715
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -60109,13 +60109,13 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350255882
+          "reviewedAt": 1796461859087
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.7385,
-          "checkedAt": 1796350255882,
+          "checkedAt": 1796461859087,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -60761,12 +60761,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350262789,
+        "updatedAt": 1796461865742,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350262789
+          "updatedAt": 1796461865742
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -60826,8 +60826,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350262789,
-          "autoVerifiedAt": 1796350262789
+          "reviewedAt": 1796461865742,
+          "autoVerifiedAt": 1796461865742
         },
         "metadataVerification": {
           "status": "verified",
@@ -60835,7 +60835,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350262789,
+          "verifiedAt": 1796461865742,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -60845,7 +60845,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350262789
+        "updatedAt": 1796461865742
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -61206,12 +61206,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350273024,
+        "updatedAt": 1796461875333,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350273024
+          "updatedAt": 1796461875333
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -61260,8 +61260,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350273024,
-          "autoVerifiedAt": 1796350273024
+          "reviewedAt": 1796461875333,
+          "autoVerifiedAt": 1796461875333
         },
         "metadataVerification": {
           "status": "verified",
@@ -61269,7 +61269,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350273024,
+          "verifiedAt": 1796461875333,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -61280,7 +61280,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350273024
+        "updatedAt": 1796461875333
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -61651,12 +61651,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350283165,
+        "updatedAt": 1796461884904,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350283165
+          "updatedAt": 1796461884904
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -61703,8 +61703,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350283165,
-          "autoVerifiedAt": 1796350283165
+          "reviewedAt": 1796461884904,
+          "autoVerifiedAt": 1796461884904
         },
         "metadataVerification": {
           "status": "verified",
@@ -61712,7 +61712,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350283165,
+          "verifiedAt": 1796461884904,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -61723,7 +61723,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350283165
+        "updatedAt": 1796461884904
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -62039,13 +62039,13 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350286847
+          "reviewedAt": 1796461888226
         },
         "metadataVerification": {
           "status": "unverified",
           "reason": "unverified",
           "confidence": 0.8449,
-          "checkedAt": 1796350286847,
+          "checkedAt": 1796461888226,
           "warnings": [
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
           ]
@@ -62318,12 +62318,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350296841,
+        "updatedAt": 1796461897802,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796350296841
+          "updatedAt": 1796461897802
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -62364,8 +62364,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350296841,
-          "autoVerifiedAt": 1796350296841
+          "reviewedAt": 1796461897802,
+          "autoVerifiedAt": 1796461897802
         },
         "metadataVerification": {
           "status": "verified",
@@ -62373,7 +62373,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350296841,
+          "verifiedAt": 1796461897802,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -62384,7 +62384,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796350296841
+        "updatedAt": 1796461897802
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -62724,12 +62724,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350303741,
+        "updatedAt": 1796461904235,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796350303741
+          "updatedAt": 1796461904235
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -62773,8 +62773,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350303741,
-          "autoVerifiedAt": 1796350303741
+          "reviewedAt": 1796461904235,
+          "autoVerifiedAt": 1796461904235
         },
         "metadataVerification": {
           "status": "verified",
@@ -62782,7 +62782,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350303741,
+          "verifiedAt": 1796461904235,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -62792,7 +62792,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796350303741
+        "updatedAt": 1796461904235
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -63600,12 +63600,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350313895,
+        "updatedAt": 1796461913852,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796350313895
+          "updatedAt": 1796461913852
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -63666,8 +63666,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350313895,
-          "autoVerifiedAt": 1796350313895
+          "reviewedAt": 1796461913852,
+          "autoVerifiedAt": 1796461913852
         },
         "metadataVerification": {
           "status": "verified",
@@ -63675,7 +63675,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350313895,
+          "verifiedAt": 1796461913852,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -63686,7 +63686,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796350313895
+        "updatedAt": 1796461913852
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -63961,12 +63961,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350324048,
+        "updatedAt": 1796461923369,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796350324048
+          "updatedAt": 1796461923369
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -64005,8 +64005,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350324048,
-          "autoVerifiedAt": 1796350324048
+          "reviewedAt": 1796461923369,
+          "autoVerifiedAt": 1796461923369
         },
         "metadataVerification": {
           "status": "verified",
@@ -64014,7 +64014,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350324048,
+          "verifiedAt": 1796461923369,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -64025,7 +64025,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796350324048
+        "updatedAt": 1796461923369
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -64268,12 +64268,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350334295,
+        "updatedAt": 1796461932970,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796350334295
+          "updatedAt": 1796461932970
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -64315,8 +64315,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350334296,
-          "autoVerifiedAt": 1796350334296
+          "reviewedAt": 1796461932971,
+          "autoVerifiedAt": 1796461932971
         },
         "metadataVerification": {
           "status": "verified",
@@ -64324,7 +64324,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350334296,
+          "verifiedAt": 1796461932971,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -64335,7 +64335,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796350334295
+        "updatedAt": 1796461932970
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -64701,12 +64701,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350344405,
+        "updatedAt": 1796461942539,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350344405
+          "updatedAt": 1796461942539
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -64753,8 +64753,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350344405,
-          "autoVerifiedAt": 1796350344405
+          "reviewedAt": 1796461942539,
+          "autoVerifiedAt": 1796461942539
         },
         "metadataVerification": {
           "status": "verified",
@@ -64762,7 +64762,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350344405,
+          "verifiedAt": 1796461942539,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -64773,7 +64773,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350344405
+        "updatedAt": 1796461942539
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -65081,12 +65081,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350354534,
+        "updatedAt": 1796461952078,
         "metadataError": "",
         "citations": {
           "count": 376,
           "source": "OpenAlex",
-          "updatedAt": 1796350354534
+          "updatedAt": 1796461952078
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -65134,8 +65134,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350354534,
-          "autoVerifiedAt": 1796350354534
+          "reviewedAt": 1796461952078,
+          "autoVerifiedAt": 1796461952078
         },
         "metadataVerification": {
           "status": "verified",
@@ -65143,7 +65143,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350354534,
+          "verifiedAt": 1796461952078,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -65154,7 +65154,7 @@
       "citations": {
         "count": 376,
         "source": "OpenAlex",
-        "updatedAt": 1796350354534
+        "updatedAt": 1796461952078
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -65466,12 +65466,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350364623,
+        "updatedAt": 1796461961594,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350364623
+          "updatedAt": 1796461961594
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -65518,8 +65518,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350364623,
-          "autoVerifiedAt": 1796350364623
+          "reviewedAt": 1796461961594,
+          "autoVerifiedAt": 1796461961594
         },
         "metadataVerification": {
           "status": "verified",
@@ -65527,7 +65527,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350364623,
+          "verifiedAt": 1796461961594,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -65538,7 +65538,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350364623
+        "updatedAt": 1796461961594
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -65819,12 +65819,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350374653,
+        "updatedAt": 1796461971162,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796350374653
+          "updatedAt": 1796461971162
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -65865,8 +65865,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350374653,
-          "autoVerifiedAt": 1796350374653
+          "reviewedAt": 1796461971162,
+          "autoVerifiedAt": 1796461971162
         },
         "metadataVerification": {
           "status": "verified",
@@ -65874,7 +65874,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350374653,
+          "verifiedAt": 1796461971162,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -65885,7 +65885,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796350374653
+        "updatedAt": 1796461971162
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -66212,12 +66212,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350384792,
+        "updatedAt": 1796461980751,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350384792
+          "updatedAt": 1796461980751
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -66264,8 +66264,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350384792,
-          "autoVerifiedAt": 1796350384792
+          "reviewedAt": 1796461980751,
+          "autoVerifiedAt": 1796461980751
         },
         "metadataVerification": {
           "status": "verified",
@@ -66273,7 +66273,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350384792,
+          "verifiedAt": 1796461980751,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -66284,7 +66284,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350384792
+        "updatedAt": 1796461980751
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -66632,12 +66632,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350394854,
+        "updatedAt": 1796461990335,
         "metadataError": "",
         "citations": {
           "count": 2,
           "source": "OpenAlex",
-          "updatedAt": 1796350394854
+          "updatedAt": 1796461990335
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -66682,8 +66682,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350394854,
-          "autoVerifiedAt": 1796350394854
+          "reviewedAt": 1796461990336,
+          "autoVerifiedAt": 1796461990336
         },
         "metadataVerification": {
           "status": "verified",
@@ -66691,7 +66691,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350394854,
+          "verifiedAt": 1796461990336,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -66702,7 +66702,7 @@
       "citations": {
         "count": 2,
         "source": "OpenAlex",
-        "updatedAt": 1796350394854
+        "updatedAt": 1796461990335
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -67057,12 +67057,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350404962,
+        "updatedAt": 1796461999864,
         "metadataError": "",
         "citations": {
           "count": 4,
           "source": "OpenAlex",
-          "updatedAt": 1796350404962
+          "updatedAt": 1796461999864
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -67109,8 +67109,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350404962,
-          "autoVerifiedAt": 1796350404962
+          "reviewedAt": 1796461999865,
+          "autoVerifiedAt": 1796461999865
         },
         "metadataVerification": {
           "status": "verified",
@@ -67118,7 +67118,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350404962,
+          "verifiedAt": 1796461999865,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -67129,7 +67129,7 @@
       "citations": {
         "count": 4,
         "source": "OpenAlex",
-        "updatedAt": 1796350404962
+        "updatedAt": 1796461999864
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -67480,12 +67480,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350415051,
+        "updatedAt": 1796462009405,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350415051
+          "updatedAt": 1796462009405
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -67530,8 +67530,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350415051,
-          "autoVerifiedAt": 1796350415051
+          "reviewedAt": 1796462009405,
+          "autoVerifiedAt": 1796462009405
         },
         "metadataVerification": {
           "status": "verified",
@@ -67539,7 +67539,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350415051,
+          "verifiedAt": 1796462009405,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -67550,7 +67550,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350415051
+        "updatedAt": 1796462009405
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -68121,12 +68121,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350421930,
+        "updatedAt": 1796462015870,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350421930
+          "updatedAt": 1796462015870
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -68186,8 +68186,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350421930,
-          "autoVerifiedAt": 1796350421930
+          "reviewedAt": 1796462015870,
+          "autoVerifiedAt": 1796462015870
         },
         "metadataVerification": {
           "status": "verified",
@@ -68195,7 +68195,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350421930,
+          "verifiedAt": 1796462015870,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -68205,7 +68205,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350421930
+        "updatedAt": 1796462015870
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -69020,12 +69020,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350428833,
+        "updatedAt": 1796462022397,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350428833
+          "updatedAt": 1796462022397
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -69085,8 +69085,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350428833,
-          "autoVerifiedAt": 1796350428833
+          "reviewedAt": 1796462022398,
+          "autoVerifiedAt": 1796462022398
         },
         "metadataVerification": {
           "status": "verified",
@@ -69094,7 +69094,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350428833,
+          "verifiedAt": 1796462022398,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "title-search failed: request failed: HTTP Error 429: Too Many Requests"
@@ -69104,7 +69104,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350428833
+        "updatedAt": 1796462022397
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -69478,12 +69478,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350438952,
+        "updatedAt": 1796462031890,
         "metadataError": "",
         "citations": {
           "count": 1,
           "source": "OpenAlex",
-          "updatedAt": 1796350438952
+          "updatedAt": 1796462031890
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -69528,8 +69528,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350438952,
-          "autoVerifiedAt": 1796350438952
+          "reviewedAt": 1796462031890,
+          "autoVerifiedAt": 1796462031890
         },
         "metadataVerification": {
           "status": "verified",
@@ -69537,7 +69537,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350438952,
+          "verifiedAt": 1796462031890,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -69548,7 +69548,7 @@
       "citations": {
         "count": 1,
         "source": "OpenAlex",
-        "updatedAt": 1796350438952
+        "updatedAt": 1796462031890
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -69899,12 +69899,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350449000,
+        "updatedAt": 1796462041472,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350449000
+          "updatedAt": 1796462041472
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -69953,8 +69953,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350449000,
-          "autoVerifiedAt": 1796350449000
+          "reviewedAt": 1796462041472,
+          "autoVerifiedAt": 1796462041472
         },
         "metadataVerification": {
           "status": "verified",
@@ -69962,7 +69962,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350449000,
+          "verifiedAt": 1796462041472,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -69973,7 +69973,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350449000
+        "updatedAt": 1796462041472
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -70244,12 +70244,12 @@
           ]
         },
         "matchedFromPdf": false,
-        "updatedAt": 1796350459139,
+        "updatedAt": 1796462051010,
         "metadataError": "",
         "citations": {
           "count": 0,
           "source": "OpenAlex",
-          "updatedAt": 1796350459139
+          "updatedAt": 1796462051010
         },
         "metadataReview": {
           "status": "accepted-auto",
@@ -70292,8 +70292,8 @@
               "title-search failed: request failed: HTTP Error 429: Too Many Requests"
             ]
           },
-          "reviewedAt": 1796350459139,
-          "autoVerifiedAt": 1796350459139
+          "reviewedAt": 1796462051010,
+          "autoVerifiedAt": 1796462051010
         },
         "metadataVerification": {
           "status": "verified",
@@ -70301,7 +70301,7 @@
           "confidence": 0.995,
           "method": "openalex-id-revalidated",
           "stage": "index",
-          "verifiedAt": 1796350459139,
+          "verifiedAt": 1796462051010,
           "warnings": [
             "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
             "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
@@ -70312,7 +70312,7 @@
       "citations": {
         "count": 0,
         "source": "OpenAlex",
-        "updatedAt": 1796350459139
+        "updatedAt": 1796462051010
       },
       "paperCard": {
         "schemaVersion": 1,
@@ -70360,7 +70360,7 @@
   "historicalMetadataUpdatedAt": 1787560753289,
   "schemaVersion": 5,
   "appVersion": "5.3",
-  "metadataUpdatedAt": 1796350459259,
-  "metadataUpdatedAtIso": "2026-12-04T02:14:19.259837+00:00",
+  "metadataUpdatedAt": 1796462051130,
+  "metadataUpdatedAtIso": "2026-12-05T09:14:11.130529+00:00",
   "paperCardSchemaVersion": 1
 }
