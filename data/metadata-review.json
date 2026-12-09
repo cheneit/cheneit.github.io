@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "updaterVersion": "5.3",
   "mode": "daily",
-  "generatedAt": "2026-12-08T12:04:27.422393+00:00",
+  "generatedAt": "2026-12-09T12:57:33.706133+00:00",
   "acceptThreshold": 0.78,
   "summary": {
     "accepted": 140,
@@ -11,8 +11,8 @@
     "error": 0,
     "conflicts": 1,
     "pdfParsed": 0,
-    "exactVerified": 140,
-    "compositeVerified": 0
+    "exactVerified": 139,
+    "compositeVerified": 1
   },
   "results": [
     {
@@ -1301,14 +1301,14 @@
       "itemId": "xjmbohgiyamjjka2t3",
       "originalTitle": "FuB2025arXiv-Altermagnetism Induced Bogoliubov Fermi Surface From Topological Superconductivity",
       "status": "accepted",
-      "confidence": 0.995,
+      "confidence": 1.0,
       "method": "doi-query",
-      "verification": "exact-doi",
+      "verification": "composite",
       "verified": true,
       "stage": "index",
-      "candidateTitle": "Competition and coexistence of superconducting symmetries in $p$-wave magnets",
-      "currentTitle": "Competition and coexistence of superconducting symmetries in $p$-wave magnets",
-      "doi": "10.48550/arxiv.2605.17649",
+      "candidateTitle": "Competition and coexistence of superconducting symmetries in p -wave magnets",
+      "currentTitle": "Competition and coexistence of superconducting symmetries in p -wave magnets",
+      "doi": "10.1088/1361-648x/aec526",
       "openAlexId": "https://openalex.org/W7161743504",
       "authors": [
         "J. E. C. Carmelo",
@@ -1316,7 +1316,7 @@
         "Pedro D. Sacramento"
       ],
       "year": 2026,
-      "identifierMatch": "doi",
+      "identifierMatch": "",
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
@@ -1703,7 +1703,7 @@
         "Feixiong Quan",
         "Hongxi Song",
         "Yunmei Zhang",
-        "Wenhao Liu",
+        "wenhao liu",
         "Priti Yadav",
         "Haohao Sheng"
       ],
