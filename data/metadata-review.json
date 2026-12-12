@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "updaterVersion": "5.3",
   "mode": "daily",
-  "generatedAt": "2026-12-11T16:36:20.346105+00:00",
+  "generatedAt": "2026-12-12T15:49:08.401681+00:00",
   "acceptThreshold": 0.78,
   "summary": {
     "accepted": 140,
@@ -940,9 +940,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -1342,14 +1340,14 @@
         "Morteza Aghaee",
         "Zulfi Alam",
         "Mariusz Andrzejczuk",
-        "Andrey Antipov",
-        "Mikhail Astafev",
+        "Andrey E. Antipov",
+        "Mikhail A. Astafev",
         "Lukas Avilovas",
         "Amin Barzegar",
         "Bela Bauer",
         "Jonathan Becker",
         "Juan M. Bello‐Rivas",
-        "Umesh Bhaskar"
+        "Umesh Kumar Bhaskar"
       ],
       "year": 2025,
       "identifierMatch": "doi",
@@ -2152,9 +2150,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2181,8 +2177,7 @@
       "authorScore": 1.0,
       "yearScore": 0.0,
       "warnings": [
-        "stored-openalex-id-year-conflict",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-year-conflict"
       ],
       "message": ""
     },
@@ -2210,9 +2205,7 @@
       "titleScore": 0.9851,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
