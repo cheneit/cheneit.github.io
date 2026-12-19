@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "updaterVersion": "5.3",
   "mode": "daily",
-  "generatedAt": "2026-12-18T06:47:06.671436+00:00",
+  "generatedAt": "2026-12-19T06:24:37.616206+00:00",
   "acceptThreshold": 0.78,
   "summary": {
     "accepted": 140,
@@ -169,13 +169,13 @@
       "openAlexId": "https://openalex.org/W7140550325",
       "authors": [
         "David Caldevilla‐Asenjo",
-        "Gorm O. Steffensen",
+        "Gorm Ole Steffensen",
         "Sara Catalano",
         "Alberto Hijano",
         "Maxim Ilyn",
         "Celia Rogero",
         "Ramón Aguado",
-        "F. S. Bergeret",
+        "F. Sebastian Bergeret",
         "A. Levy Yeyati"
       ],
       "year": 2026,
@@ -236,7 +236,7 @@
         "G. C. Gardner",
         "Tyler Lindemann",
         "Michael J. Manfra",
-        "L. I. Glazman",
+        "Leonid I. Glazman",
         "Felix von Oppen",
         "Nicola Paradiso",
         "Christoph Strunk"
@@ -343,8 +343,8 @@
       "doi": "10.1146/annurev-conmatphys-031119-050711",
       "openAlexId": "https://openalex.org/W3106107777",
       "authors": [
-        "D. F. Agterberg",
-        "J. C. Davis",
+        "Daniel F. Agterberg",
+        "J. C. Séamus Davis",
         "Stephen D. Edkins",
         "Eduardo Fradkin",
         "Dale J. Van Harlingen",
@@ -699,7 +699,7 @@
       "openAlexId": "https://openalex.org/W2972810264",
       "authors": [
         "Tong Zhou",
-        "Matthieu Dartiailh",
+        "Matthieu C. Dartiailh",
         "William Mayer",
         "Jong E. Han",
         "Alex Matos-Abiague",
@@ -729,7 +729,7 @@
       "openAlexId": "https://openalex.org/W3122224748",
       "authors": [
         "Tong Zhou",
-        "Matthieu Dartiailh",
+        "Matthieu C. Dartiailh",
         "Kasra Sardashti",
         "Jong E. Han",
         "Alex Matos-Abiague",
@@ -1121,7 +1121,7 @@
       "authors": [
         "Szczepan Głodzik",
         "Nicholas Sedlmayr",
-        "T. Domański"
+        "Tadeusz Domański"
       ],
       "year": 2020,
       "identifierMatch": "doi",
@@ -1177,7 +1177,7 @@
       "openAlexId": "https://openalex.org/W4399853870",
       "authors": [
         "Fernando Domínguez",
-        "E. G. Novik",
+        "Elena G. Novik",
         "Patrik Recher"
       ],
       "year": 2024,
@@ -1402,7 +1402,7 @@
         "Andreas Kreisel",
         "Yue Yu",
         "Brian M. Andersen",
-        "D. F. Agterberg"
+        "Daniel F. Agterberg"
       ],
       "year": 2024,
       "identifierMatch": "doi",
@@ -1939,9 +1939,9 @@
       "openAlexId": "https://openalex.org/W4413927728",
       "authors": [
         "M. P. Nowak",
-        "M. Zegrodnik",
+        "Michał Zegrodnik",
         "D. Grzelec",
-        "B. Szafran",
+        "Bartłomiej Szafran",
         "R. Citro",
         "P. Wójcik"
       ],
@@ -2499,7 +2499,7 @@
       "openAlexId": "https://openalex.org/W7134129816",
       "authors": [
         "S. Wang",
-        "J. C. Davis"
+        "J. C. Séamus Davis"
       ],
       "year": 2026,
       "identifierMatch": "doi",
@@ -2588,7 +2588,7 @@
       "authors": [
         "Zhengyan Darius Shi",
         "Zhaoyu Han",
-        "S. Raghu",
+        "Srinivas Raghu",
         "Ashvin Vishwanath"
       ],
       "year": 2026,
@@ -2839,7 +2839,7 @@
         "Xun-Jiang Luo",
         "Jin-Xin Hu",
         "Mengli Hu",
-        "K. T. Law"
+        "Kam Tuen Law"
       ],
       "year": 2026,
       "identifierMatch": "doi",
@@ -3145,10 +3145,10 @@
       "doi": "10.1103/1gzp-yq6h",
       "openAlexId": "https://openalex.org/W7171465410",
       "authors": [
-        "T. T. Osterholt",
+        "Tomas T. Osterholt",
         "Lumen Eek",
         "C. Morais Smith",
-        "R. A. Duine"
+        "Rembert A. Duine"
       ],
       "year": 2026,
       "identifierMatch": "",
@@ -3404,7 +3404,7 @@
       "authors": [
         "Tim Kokkeler",
         "Risto Ojajärvi",
-        "F. S. Bergeret",
+        "F. Sebastian Bergeret",
         "Tero Tapio Heikkilä"
       ],
       "year": 2026,
@@ -3527,14 +3527,14 @@
       "itemId": "mfl7jcpj7smt6sxyfy",
       "originalTitle": "Interedge backscattering in quantum spin Hall-based NS and SNS junctions",
       "status": "accepted",
-      "confidence": 0.995,
+      "confidence": 0.99,
       "method": "openalex-id-revalidated",
-      "verification": "exact-doi",
+      "verification": "exact-arxiv",
       "verified": true,
       "stage": "index",
-      "candidateTitle": "Interedge backscattering in quantum spin Hall-based NS and SNS junctions",
-      "currentTitle": "Interedge backscattering in quantum spin Hall-based NS and SNS junctions",
-      "doi": "10.48550/arxiv.2608.20939",
+      "candidateTitle": "Interedge backscattering in quantum spin Hall–based NS and SNS junctions",
+      "currentTitle": "Interedge backscattering in quantum spin Hall–based NS and SNS junctions",
+      "doi": "10.1103/2p3y-3tth",
       "openAlexId": "https://openalex.org/W7204131361",
       "authors": [
         "Cajetab Heinz",
@@ -3542,7 +3542,7 @@
         "Fernando Domínguez"
       ],
       "year": 2026,
-      "identifierMatch": "doi",
+      "identifierMatch": "arxiv",
       "titleScore": 1.0,
       "authorScore": 0.9815,
       "yearScore": 1.0,
@@ -4216,7 +4216,7 @@
         "Irene Castro",
         "Rubén Seoane Souto",
         "Daniel Ramos",
-        "J. C. Abadillo-Uriel"
+        "José Carlos Abadillo-Uriel"
       ],
       "year": 2026,
       "identifierMatch": "doi",
@@ -4478,7 +4478,7 @@
         "Vincenzo Claudio Pierro",
         "Luigi Troiano",
         "E. Mejuto-Villa",
-        "S. Pagano",
+        "Sergio Pagano",
         "Giovanni Filatrella"
       ],
       "year": 2018,
@@ -5010,7 +5010,7 @@
         "Michael Demos",
         "李东麒",
         "Mainak Das",
-        "Tobias Wolf",
+        "Tobias M. R. Wolf",
         "Chunli Huang"
       ],
       "year": 2026,
@@ -5336,7 +5336,7 @@
       "authors": [
         "M. Al Busaidi",
         "Tugrul Hakioglu",
-        "R. Sbiaa"
+        "Rachid Sbiaa"
       ],
       "year": 2026,
       "identifierMatch": "doi",
