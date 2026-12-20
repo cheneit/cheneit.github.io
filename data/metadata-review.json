@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "updaterVersion": "5.3",
   "mode": "daily",
-  "generatedAt": "2026-12-19T06:24:37.616206+00:00",
+  "generatedAt": "2026-12-20T06:30:24.153376+00:00",
   "acceptThreshold": 0.78,
   "summary": {
     "accepted": 140,
@@ -291,13 +291,13 @@
       "doi": "10.1103/l42w-8qrz",
       "openAlexId": "https://openalex.org/W7170198841",
       "authors": [
-        "Anonymous",
+        "Sayan Mondal",
         "Jorge Cayao"
       ],
       "year": 2026,
       "identifierMatch": "doi",
       "titleScore": 1.0,
-      "authorScore": 0.6905,
+      "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [],
       "message": ""
@@ -2227,7 +2227,7 @@
         "X. Shi",
         "Aaron J. Muhowski",
         "Samuel D. Hawkins",
-        "John F. Klem",
+        "John Frederick Klem",
         "Enrico Rossi",
         "W. Pan"
       ],
@@ -2643,13 +2643,13 @@
       "doi": "10.1103/l42w-8qrz",
       "openAlexId": "https://openalex.org/W7170198841",
       "authors": [
-        "Anonymous",
+        "Sayan Mondal",
         "Jorge Cayao"
       ],
       "year": 2026,
       "identifierMatch": "doi",
       "titleScore": 1.0,
-      "authorScore": 1.0,
+      "authorScore": 0.6905,
       "yearScore": 1.0,
       "warnings": [
         "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -3527,9 +3527,9 @@
       "itemId": "mfl7jcpj7smt6sxyfy",
       "originalTitle": "Interedge backscattering in quantum spin Hall-based NS and SNS junctions",
       "status": "accepted",
-      "confidence": 0.99,
+      "confidence": 0.995,
       "method": "openalex-id-revalidated",
-      "verification": "exact-arxiv",
+      "verification": "exact-doi",
       "verified": true,
       "stage": "index",
       "candidateTitle": "Interedge backscattering in quantum spin Hall–based NS and SNS junctions",
@@ -3542,7 +3542,7 @@
         "Fernando Domínguez"
       ],
       "year": 2026,
-      "identifierMatch": "arxiv",
+      "identifierMatch": "doi",
       "titleScore": 1.0,
       "authorScore": 0.9815,
       "yearScore": 1.0,
@@ -3955,7 +3955,7 @@
       "doi": "10.1103/h2ys-c3rz",
       "openAlexId": "https://openalex.org/W7204939811",
       "authors": [
-        "Anonymous",
+        "Eric Petermann",
         "Kristian Mæland",
         "Haye Hinrichsen",
         "Björn Trauzettel"
@@ -3963,7 +3963,7 @@
       "year": 2026,
       "identifierMatch": "doi",
       "titleScore": 0.7571,
-      "authorScore": 0.8534,
+      "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
         "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -4565,7 +4565,7 @@
       "doi": "10.1103/6327-7256",
       "openAlexId": "https://openalex.org/W7214093268",
       "authors": [
-        "Anonymous",
+        "Ling-Fang Lin",
         "Yang Zhang",
         "Satoshi Okamoto",
         "Adriana Moreo",
@@ -4575,7 +4575,7 @@
       "year": 2026,
       "identifierMatch": "doi",
       "titleScore": 1.0,
-      "authorScore": 1.0,
+      "authorScore": 0.8939,
       "yearScore": 1.0,
       "warnings": [
         "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
@@ -4628,7 +4628,7 @@
       "doi": "10.1103/8nkd-ksnd",
       "openAlexId": "https://openalex.org/W7222955575",
       "authors": [
-        "XIANG Longjun",
+        "Longjun Xiang",
         "Hao Jin",
         "Jian Wang"
       ],
