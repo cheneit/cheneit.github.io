@@ -2,17 +2,17 @@
   "schemaVersion": 2,
   "updaterVersion": "5.3",
   "mode": "daily",
-  "generatedAt": "2026-12-24T07:48:07.915499+00:00",
+  "generatedAt": "2026-12-25T07:55:04.101496+00:00",
   "acceptThreshold": 0.78,
   "summary": {
-    "accepted": 140,
-    "review": 7,
-    "unmatched": 36,
+    "accepted": 153,
+    "review": 17,
+    "unmatched": 13,
     "error": 0,
     "conflicts": 1,
     "pdfParsed": 0,
-    "exactVerified": 140,
-    "compositeVerified": 0
+    "exactVerified": 149,
+    "compositeVerified": 4
   },
   "results": [
     {
@@ -44,7 +44,7 @@
       "originalTitle": "Pal2025PRB-Floquet Majorana plus altermagnet-India",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -63,10 +63,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -74,7 +71,7 @@
       "originalTitle": "Lopez2025PRB-Lieb-kagome interpolated lattices",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -93,7 +90,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -103,7 +99,7 @@
       "originalTitle": "Wu2025PRB-AI-InSb nanosheet Josephson junction-HQXu",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -127,10 +123,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -138,7 +131,7 @@
       "originalTitle": "Chirolli2025CP-Diode effect in the Fraunhofer pattern of disordered PJJ",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -161,7 +154,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -171,7 +163,7 @@
       "originalTitle": "Asenjo2025arXiv-Coherent subgap transport in spin-split Josephson junctions",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -195,10 +187,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 0.5,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -206,7 +195,7 @@
       "originalTitle": "Hadji2025arXiv-Majorana with a twist",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -227,7 +216,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -238,7 +226,7 @@
       "originalTitle": "Reinhardt2025PRB-Supercurrent phi_0 JJ arrays",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -266,7 +254,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -274,25 +261,29 @@
     {
       "itemId": "xy8zo03nq4emio3z23q",
       "originalTitle": "Bobkov2025arXiv-Theory of planar quasi-ballistic JJ",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.8009,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "Theory of planar quasiballistic Josephson junctions",
       "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.1103/23n7-hhk9",
+      "openAlexId": "https://openalex.org/W7213328591",
+      "authors": [
+        "G. A. Bobkov",
+        "I. V. Bobkova",
+        "Aleksandr M. Bobkov",
+        "K. B. Polevoy",
+        "Vasily S. Stolyarov"
       ],
+      "year": 2026,
+      "identifierMatch": "",
+      "titleScore": 0.7907,
+      "authorScore": 1.0,
+      "yearScore": 0.5,
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
@@ -300,7 +291,7 @@
       "originalTitle": "Cayao2025arXiv-Nonlocal JDE in minimal Kitaev chains",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -318,8 +309,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -329,7 +318,7 @@
       "originalTitle": "Fracassi2025arXiv-Intrinsic and Tunable SDE in QSH system",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -349,8 +338,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -358,25 +345,34 @@
     {
       "itemId": "bdl7rbwwmqdmiplulqm",
       "originalTitle": "Wang2025arXiv-Fermi surface dictates superconducting properties for a d-wave pairing state",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.4661,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "The Physics of Pair-Density Waves: Cuprate Superconductors and Beyond",
       "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.1146/annurev-conmatphys-031119-050711",
+      "openAlexId": "https://openalex.org/W3106107777",
+      "authors": [
+        "Daniel F. Agterberg",
+        "J. C. Séamus Davis",
+        "Stephen D. Edkins",
+        "Eduardo H. Fradkin",
+        "Dale J. Van Harlingen",
+        "Steven Allan Kivelson",
+        "Patrick A. Lee",
+        "Leo Radzihovsky",
+        "John M. Tranquada",
+        "Yuxuan Wang"
       ],
+      "year": 2020,
+      "identifierMatch": "",
+      "titleScore": 0.4028,
+      "authorScore": 1.0,
+      "yearScore": 0.0,
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
@@ -384,7 +380,7 @@
       "originalTitle": "Singer2025arXiv-Positional memory of skyrmions in magnetic bilayers",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -403,7 +399,6 @@
       "authorScore": 1.0,
       "yearScore": 0.5,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -413,7 +408,7 @@
       "originalTitle": "Li2025arXiv-Quantum Coulomb drag signatures of MBS",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -429,10 +424,7 @@
       "titleScore": 0.8837,
       "authorScore": 1.0,
       "yearScore": 0.5,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -440,7 +432,7 @@
       "originalTitle": "Zhu2025arXiv-AMSFET",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -464,7 +456,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -475,7 +466,7 @@
       "originalTitle": "Ouyang2025arXiv-Quantum geometric Planar Magnetotransport",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -493,7 +484,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -525,9 +515,7 @@
       "warnings": [
         "stored-openalex-id-title-conflict",
         "stored-openalex-id-author-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
     },
@@ -536,7 +524,7 @@
       "originalTitle": "Bedow2025npjQI-Solving the Bernstein-Vazirani problem using Majorana-based topological quantum algorithms",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -554,7 +542,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -588,7 +575,7 @@
       "originalTitle": "Liu2025arXiv-Altermagnetism and superconductivity",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -606,8 +593,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -617,7 +602,7 @@
       "originalTitle": "Fu2025arXiv-Multiple Topological phases controlled via strain in Two-Dimensional Altermagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -639,7 +624,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -674,7 +658,7 @@
       "originalTitle": "Feng2025arXiv-Type-II quantum spin Hall insulator_Zhongyi_Lu",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -694,8 +678,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -705,7 +687,7 @@
       "originalTitle": "TZ2021PRL-QSVHK-251207",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -727,10 +709,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -738,7 +717,7 @@
       "originalTitle": "TZ2020PRL-XJ-251207",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -760,10 +739,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -771,7 +747,7 @@
       "originalTitle": "TZ2022NC-VJ-251207",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -794,7 +770,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -804,7 +779,7 @@
       "originalTitle": "Antiferroelectric Altermagnets: Antiferroelectricity Alters Magnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -827,7 +802,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -866,49 +840,53 @@
     {
       "itemId": "hvnnigsp9somj2awhwn",
       "originalTitle": "Lin2025arXiv-Chaos in BLG cavities",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.7067,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "Shaping chaos in bilayer graphene cavities",
       "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.1073/pnas.2538081123",
+      "openAlexId": "https://openalex.org/W4417297094",
+      "authors": [
+        "Jucheng Lin",
+        "Yicheng Zhuang",
+        "Anton M. Graf",
+        "Eric J. Heller",
+        "Joonas Keski-Rahkonen"
       ],
+      "year": 2026,
+      "identifierMatch": "",
+      "titleScore": 0.6667,
+      "authorScore": 1.0,
+      "yearScore": 0.5,
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
       "itemId": "tzmf04p4nepmj2cr2o8",
       "originalTitle": "Zhang2025arXiv-Stable skyrmion bundles",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.5988,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "Topology of the skyrmion bundle",
       "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.1063/1.530899",
+      "openAlexId": "https://openalex.org/W1978887282",
+      "authors": [
+        "Christian Gross"
       ],
+      "year": 1995,
+      "identifierMatch": "",
+      "titleScore": 0.7037,
+      "authorScore": 0.4,
+      "yearScore": 0.0,
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
@@ -940,7 +918,7 @@
       "originalTitle": "Laubscher2025arXiv-Andreev spin qubits bound to Josephson vortices in spin-orbit coupled PJJ",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -959,9 +937,7 @@
       "authorScore": 0.8,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
     },
@@ -970,7 +946,7 @@
       "originalTitle": "Zhu2025arXiv-AMPE",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -993,7 +969,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -1004,7 +979,7 @@
       "originalTitle": "Harle2023NC-Observing and braiding ",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1023,7 +998,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1033,7 +1007,7 @@
       "originalTitle": "Lotfizadeh2024CP-SDE sign change in epitaxial Al-InAs JJ",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1057,7 +1031,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1067,7 +1040,7 @@
       "originalTitle": "Taylor2025arXiv-Machine Learning in identifying Majorana topology",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1087,34 +1060,32 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
     },
     {
       "itemId": "0jvyvzip7bm5mjautg96",
       "originalTitle": "Szpara2025arXiv-Dynamical scarring in 2D Topologial Materials",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.2122,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "A Rydberg tweezer platform with potassium atoms",
       "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.5282/edoc.27891",
+      "openAlexId": "https://openalex.org/W3186117096",
+      "authors": [
+        "Nikolaus Lorenz"
       ],
+      "year": 2021,
+      "identifierMatch": "",
+      "titleScore": 0.2391,
+      "authorScore": 0.1905,
+      "yearScore": 0.0,
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
@@ -1122,7 +1093,7 @@
       "originalTitle": "Stuhler2020NP-TLL in the edge channels of a QSHI",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1143,9 +1114,7 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
     },
@@ -1154,7 +1123,7 @@
       "originalTitle": "Leraand2025arXiv-Spin-dependent quasiparticle lifetimes in altermagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1172,10 +1141,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 0.5,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -1183,7 +1149,7 @@
       "originalTitle": "Glodzik2020PRB-How to measure the Majorana polarization of a topological PJJ",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1201,10 +1167,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -1212,7 +1175,7 @@
       "originalTitle": "Qi2024PRL-Anomalous Fraunhofer-like patterns in quantum anom",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1236,7 +1199,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1246,7 +1208,7 @@
       "originalTitle": "Dominguez2024PRR-Fraunhofer pattern in the presence of Majorana zer",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1265,7 +1227,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1275,7 +1236,7 @@
       "originalTitle": "Song2016PRB-Quantum interference in topological insulator Josephson junctions",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1298,7 +1259,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1308,7 +1268,7 @@
       "originalTitle": "Cheng2024Matter-ML detection of MZM from zero-bias peak measurements",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1328,7 +1288,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1338,7 +1297,7 @@
       "originalTitle": "Buss2025arXiv-Braiding of Majorana Zero Modes in Vortex Cores",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1357,34 +1316,31 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 0.5,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
       "itemId": "bhiyz3nvczsmjjjv5ic",
       "originalTitle": "XC_PhD_thesis_basis",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.3761,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "PhD Thesis: Electronic correlations in multiorbital systems",
       "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.48550/arxiv.1912.04141",
+      "openAlexId": "https://openalex.org/W2991825269",
+      "authors": [
+        "José M. Pizarro"
       ],
+      "year": 2019,
+      "identifierMatch": "",
+      "titleScore": 0.3896,
+      "authorScore": 0.0,
+      "yearScore": 0.0,
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
@@ -1392,7 +1348,7 @@
       "originalTitle": "FuB2025arXiv-Altermagnetism Induced Bogoliubov Fermi Surface From Topological Superconductivity",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1411,8 +1367,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1422,7 +1376,7 @@
       "originalTitle": "MicrosoftTeam2025PRB-Blueprint for fault-tolerant quantum computation with topological qubit arrays",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1449,10 +1403,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -1460,7 +1411,7 @@
       "originalTitle": "Zhang2025PRB-Quantifying the non-Abelian property of Andreev bound states\nin inhomogeneous Majorana nanowires",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1480,7 +1431,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1490,7 +1440,7 @@
       "originalTitle": "Roig2024PRB-Minimal models for altermagnetism",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1511,7 +1461,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1521,7 +1470,7 @@
       "originalTitle": "Petermann2025PRB-Spin-resolved quasiparticle interference patterns on altermagnets via non-spin-resolved STM",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1540,7 +1489,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1550,7 +1498,7 @@
       "originalTitle": "Ezawa2025PRB-spdgif-altermagnet",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1567,9 +1515,7 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-title-conflict"
       ],
       "message": ""
     },
@@ -1578,7 +1524,7 @@
       "originalTitle": "Nikolic2025arXiv-Necessary conditions for spin-resolved JDE across strongly spin-polarized magnetic materials",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1598,7 +1544,6 @@
       "yearScore": 0.5,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -1609,7 +1554,7 @@
       "originalTitle": "Chen2025PRL-one-way valley-robust transport eage-engnering",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1632,7 +1577,6 @@
       "yearScore": 1.0,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1642,7 +1586,7 @@
       "originalTitle": "Li2025PRL-Quantum metric-based optical selection rules",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1660,7 +1604,6 @@
       "authorScore": 1.0,
       "yearScore": 0.5,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -1671,7 +1614,7 @@
       "originalTitle": "Abbout2018PRL - Cooperative Charge Pumping and Enhanced Skyrmion Mobility",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1692,7 +1635,6 @@
       "yearScore": 0.0,
       "warnings": [
         "stored-openalex-id-year-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1702,7 +1644,7 @@
       "originalTitle": "Kloss2021NJP - Tkwant a software package for time-dependent quantum transport",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1725,7 +1667,6 @@
       "yearScore": 0.0,
       "warnings": [
         "stored-openalex-id-year-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1735,7 +1676,7 @@
       "originalTitle": "Gruber2025arXiv-Skyrmion Lattice Order Controlled by Confinement Geometry",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1762,7 +1703,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1772,7 +1712,7 @@
       "originalTitle": " Lombardi2025CM-Supercurrent_modulation_in_InSb_nanoflag-based_Jos",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1800,9 +1740,7 @@
       "authorScore": 1.0,
       "yearScore": 0.5,
       "warnings": [
-        "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-title-conflict"
       ],
       "message": ""
     },
@@ -1811,7 +1749,7 @@
       "originalTitle": "Wang2025arXiv-Atomic-scale spin sensing of a 2D d-wave altermagnet via helical tunneling",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1839,7 +1777,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1849,7 +1786,7 @@
       "originalTitle": "Fu2025arXiv-Atomic-scale visualization of d-wave altermagnetism",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1874,10 +1811,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 0.5,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -1885,7 +1819,7 @@
       "originalTitle": "Ga2026PRB-Chiral geometry driven chiral magnetism",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1908,7 +1842,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1918,7 +1851,7 @@
       "originalTitle": "Venditti2026PRB-Angular momentum of vortex-core MZM",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1937,7 +1870,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -1947,7 +1879,7 @@
       "originalTitle": "Sun2016PRL-MZM detected with spin selective Andreev reflection in the vortex of a topological superconductor",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -1975,9 +1907,7 @@
       "authorScore": 1.0,
       "yearScore": 0.0,
       "warnings": [
-        "stored-openalex-id-year-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-year-conflict"
       ],
       "message": ""
     },
@@ -1986,7 +1916,7 @@
       "originalTitle": "Heinsdorf2026PRB-Proximitizing altermagnets with conventional superconductors",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2003,11 +1933,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2015,7 +1941,7 @@
       "originalTitle": "Wang2026PRB-Quantized CAR in AM-AMTSC-AM heterojunction",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2036,7 +1962,6 @@
       "yearScore": 1.0,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2046,7 +1971,7 @@
       "originalTitle": "Dong2025arXiv-Spontaneous emergence of altermagnetism in the single-orbital extended Hubbard model",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2068,10 +1993,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2079,7 +2001,7 @@
       "originalTitle": "Nowak2025PRB-sgm anistropy Fermi surface",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2102,7 +2024,6 @@
       "yearScore": 0.5,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2112,7 +2033,7 @@
       "originalTitle": "Cayao2026JPSJ-NH JJ with Four MZM",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2130,9 +2051,7 @@
       "authorScore": 1.0,
       "yearScore": 0.5,
       "warnings": [
-        "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-title-conflict"
       ],
       "message": ""
     },
@@ -2187,7 +2106,7 @@
       "originalTitle": "Wang2026arXiv-Electric field switching of altermagnetic spin-splitting in multiferroic skyrmions",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2214,10 +2133,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2225,7 +2141,7 @@
       "originalTitle": "Zhu2026PRB-Wavefunction textures in twisted bilayer graphene from first principles",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2246,10 +2162,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2257,7 +2170,7 @@
       "originalTitle": "Leask2026arXiv-Interactions of composite magnetic skyrmion-superconducting vortex pairs in ferromagnetic superconductors",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2276,7 +2189,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2286,7 +2198,7 @@
       "originalTitle": "Qin2026arXiv-Revealing altermagnetic Fermi surfaces with two Kondo impurities",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2308,7 +2220,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2318,7 +2229,7 @@
       "originalTitle": "Sardinero2024PRB-Topological superconductivity in a magnetic-texture coupled JJ",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2337,9 +2248,7 @@
       "authorScore": 1.0,
       "yearScore": 0.0,
       "warnings": [
-        "stored-openalex-id-year-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-year-conflict"
       ],
       "message": ""
     },
@@ -2348,7 +2257,7 @@
       "originalTitle": "Yang2026PRB-Engineering Hubbard models with gated two-dimensional moire systems",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2367,10 +2276,7 @@
       "titleScore": 0.9851,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2378,7 +2284,7 @@
       "originalTitle": "Cuozzo2026PRXQ-Buried Dirac Points in QSHI-Implications for Majorana Kramers Pair-Based Quantum Computing",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2402,7 +2308,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2412,7 +2317,7 @@
       "originalTitle": "Crawford2026PRB-Josephson anomalous vortices",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2431,10 +2336,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2442,7 +2344,7 @@
       "originalTitle": "Nakazawa2026arXiv-Probing Fermi-surface spin-textures via the nonlinear SdH effect",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2463,7 +2365,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -2474,7 +2375,7 @@
       "originalTitle": "Liu2026arXiv-Current-driven nonlinear skyrmion dynamics in altermagnet",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2494,7 +2395,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2504,7 +2404,7 @@
       "originalTitle": "Fu2025arXiv-Floquet engineering spin triplet states in unconventional magnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2524,10 +2424,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2559,7 +2456,7 @@
       "originalTitle": "Liu2026arXiv-Tunable two-dimensional Dirac-Weyl Semimetal Phase induced by Altermagnetism",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2578,7 +2475,6 @@
       "authorScore": 1.0,
       "yearScore": 0.5,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2588,7 +2484,7 @@
       "originalTitle": "Rog2026arXiv-Tapping-mode SQUID-on-tip Microscopy with Proximity Josephson Junction",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2612,10 +2508,7 @@
       "titleScore": 0.9929,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2623,7 +2516,7 @@
       "originalTitle": "Li2026arXiv-Manipulating anomalous transport vai crystal symmetry in 2D AM",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2648,11 +2541,7 @@
       "titleScore": 0.8163,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2660,7 +2549,7 @@
       "originalTitle": "Wang2026arXiv-Visualizing the odd-parity superconducting order parameter and its quasiparticle surface band in UTe2",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2678,7 +2567,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2688,7 +2576,7 @@
       "originalTitle": "Zhang2026PRB-Spin-polarized STM measurement scheme for determining the quantum geometric tensor",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2711,7 +2599,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -2720,26 +2607,26 @@
       "itemId": "h0a1g1bac1ml7nvwos",
       "originalTitle": "Masalaeva2026arXiv-Quantum vortex channels as JJ",
       "status": "accepted",
-      "confidence": 0.995,
-      "method": "doi-crossref",
-      "verification": "exact-doi",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
       "verified": true,
       "stage": "index",
-      "candidateTitle": "Quantum vortex channels as JJ",
-      "currentTitle": "Quantum vortex channels as JJ",
-      "doi": "10.55776/coe1",
-      "openAlexId": "",
+      "candidateTitle": "Quantum vortex channels as Josephson junctions",
+      "currentTitle": "Quantum vortex channels as Josephson junctions",
+      "doi": "10.48550/arxiv.2602.01889",
+      "openAlexId": "https://openalex.org/W7127518777",
       "authors": [
         "Natalia Masalaeva",
         "Wyatt Kirkby",
         "Francesca Ferlaino",
         "Russell N. Bisset"
       ],
-      "year": null,
-      "identifierMatch": "doi",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 0.7733,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
       "warnings": [],
       "message": ""
     },
@@ -2767,9 +2654,7 @@
       "titleScore": 0.6667,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
@@ -2777,7 +2662,7 @@
       "originalTitle": "Caro2026NL-Phase rotated AM as Chern valves for topological transport",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2794,10 +2679,7 @@
       "titleScore": 0.9206,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2805,7 +2687,7 @@
       "originalTitle": "Mondal2026arXiv-Spin polarized Andreev molecules and anomalous nonlocal Josephson effects in altermagnetic junctions",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2822,10 +2704,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2833,7 +2712,7 @@
       "originalTitle": "Yu2026arXiv-Coulomb interaction unlocks Majorana-mediated electron teleportation between quantum dots",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2852,10 +2731,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2863,7 +2739,7 @@
       "originalTitle": "SZhang2025arXiv-Intrinsic antiferromagnetic half-metal and topological phases in the ferrovalley states of the sliding bilayer altermagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2880,7 +2756,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -2889,33 +2764,34 @@
     {
       "itemId": "a9p0f80hyj5mmis3z7o",
       "originalTitle": "Yue2026arXiv-Chirality breaking of Majorana edge modes induced by Chemical potential Shifts",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 1.0,
+      "method": "title-search",
+      "verification": "composite",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Chirality breaking of Majorana edge modes induced by chemical potential shifts",
+      "currentTitle": "Chirality breaking of Majorana edge modes induced by chemical potential shifts",
+      "doi": "10.1088/1572-9494/ae9b88",
+      "openAlexId": "https://openalex.org/W7134239767",
+      "authors": [
+        "Xin Yue",
+        "Guo-Jian Qiao"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "",
+      "titleScore": 1.0,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [],
+      "message": ""
     },
     {
       "itemId": "bph9ctqy0e9mmiskovm",
       "originalTitle": "Chudnovsky2026arXiv-Skyrmion Cyclotron Resonance in Ferrimagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -2932,10 +2808,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -2998,7 +2871,7 @@
       "originalTitle": "Symmetry Criteria for Unconventional Magnetism",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3017,10 +2890,7 @@
       "titleScore": 0.8932,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -3028,7 +2898,7 @@
       "originalTitle": "Mizoguchi2026arXiv-Orbital-Zeeman cross correlation in p- and d-wave altermagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3046,7 +2916,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3056,7 +2925,7 @@
       "originalTitle": "XMZhao2026arXiv-Tailoring Corner States and Exceptional Points in Altermagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3076,10 +2945,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -3087,7 +2953,7 @@
       "originalTitle": "MZM pinned by magnetic islands",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3106,7 +2972,6 @@
       "yearScore": 1.0,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -3117,7 +2982,7 @@
       "originalTitle": "Phase-Sensitive Probe of Fermion Parity Switching",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3138,9 +3003,7 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
     },
@@ -3149,7 +3012,7 @@
       "originalTitle": "STM Kagome",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3178,9 +3041,7 @@
       "yearScore": 1.0,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
     },
@@ -3189,7 +3050,7 @@
       "originalTitle": "Orbital driven AM transport",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3208,11 +3069,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -3220,7 +3077,7 @@
       "originalTitle": "Lissajous trajectories induced by skyrmion oscillator",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3238,8 +3095,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3249,7 +3104,7 @@
       "originalTitle": "Generalized Bloch theorem",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3267,10 +3122,7 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-title-conflict"
       ],
       "message": ""
     },
@@ -3279,7 +3131,7 @@
       "originalTitle": "Vadnais2026arXiv-d-wave pair density wave superconductivity in a two orbital model",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3297,7 +3149,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3326,9 +3177,7 @@
       "titleScore": 0.3579,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
@@ -3336,7 +3185,7 @@
       "originalTitle": "SM-SC Majorana",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3358,7 +3207,6 @@
       "yearScore": 1.0,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3368,7 +3216,7 @@
       "originalTitle": "Josephson phase shift and JDE due to the inverse spin Hall effect",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3389,7 +3237,6 @@
       "warnings": [
         "stored-openalex-id-title-conflict",
         "stored-openalex-id-year-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -3398,34 +3245,40 @@
     {
       "itemId": "dweg76yjhf7mo83yi6x",
       "originalTitle": "Non-Hermitian magnetic JJ",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "0 − π transitions in non-Hermitian magnetic Josephson junctions",
+      "currentTitle": "0 − π transitions in non-Hermitian magnetic Josephson junctions",
+      "doi": "10.1063/5.0339524",
+      "openAlexId": "https://openalex.org/W7204935415",
+      "authors": [
+        "Roberto Capecelatro",
+        "Marco Marciani",
+        "Claudio Guarcello",
+        "Gabriele Campagnano",
+        "Procolo Lucignano",
+        "Roberta Citro"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 0.5814,
+      "authorScore": 0.0,
+      "yearScore": 1.0,
+      "warnings": [
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
+      ],
+      "message": ""
     },
     {
       "itemId": "phkpbff9ecmo85ijo3",
       "originalTitle": "Non-Hermitian Moire Valley Filter",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3448,7 +3301,6 @@
       "yearScore": 0.0,
       "warnings": [
         "stored-openalex-id-year-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3458,7 +3310,7 @@
       "originalTitle": "Stanescu2026PRB-Fermion parity and quantum capacitance oscillation with partially separated Majorana and quasi-Majorana modes",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3476,7 +3328,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3486,7 +3337,7 @@
       "originalTitle": "Relativistic quantum antiscar",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3506,7 +3357,6 @@
       "yearScore": 1.0,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3514,49 +3364,56 @@
     {
       "itemId": "sfvea1wgzqmso6xou8",
       "originalTitle": "Spin seebeck effect",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.6446,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "Picosecond Spin Seebeck Effect",
       "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.1103/physrevlett.118.057201",
+      "openAlexId": "https://openalex.org/W2501209084",
+      "authors": [
+        "Johannes Kimling",
+        "Gyung‐Min Choi",
+        "Jack T. Brangham",
+        "Tristan Matalla-Wagner",
+        "Torsten Huebner",
+        "Timo Kuschel",
+        "Fengyuan Yang",
+        "David G. Cahill"
       ],
+      "year": 2017,
+      "identifierMatch": "",
+      "titleScore": 0.7755,
+      "authorScore": 0.3448,
+      "yearScore": 0.0,
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
       "itemId": "etebtaa7gxemso99w9w",
       "originalTitle": "spin qubit altermagnet",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.6919,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "Gate-Controlled Spin Qubits in Confined Altermagnets",
       "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.48550/arxiv.2606.24150",
+      "openAlexId": "https://openalex.org/W7165749585",
+      "authors": [
+        "Hamed Vakili"
       ],
+      "year": 2026,
+      "identifierMatch": "",
+      "titleScore": 0.5946,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [],
       "message": "No identity-verified daily match"
     },
     {
@@ -3564,7 +3421,7 @@
       "originalTitle": "Controlling magnetic domain wall  through supercurrent",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3584,7 +3441,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3594,7 +3450,7 @@
       "originalTitle": "TPHE in Topological Insulator",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3616,9 +3472,7 @@
       "yearScore": 0.0,
       "warnings": [
         "stored-openalex-id-title-conflict",
-        "stored-openalex-id-year-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-year-conflict"
       ],
       "message": ""
     },
@@ -3699,7 +3553,7 @@
       "originalTitle": "Interedge backscattering in quantum spin Hall-based NS and SNS junctions",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3718,9 +3572,7 @@
       "authorScore": 0.9815,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
     },
@@ -3729,7 +3581,7 @@
       "originalTitle": "Pure Spin Bulk Photovoltaic Effect in an Altermagnetic Higher-Order Topological Insulator",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3748,8 +3600,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -3759,7 +3609,7 @@
       "originalTitle": "Spin-Polarized Josephson Supercurrent in Nodeless Altermagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3779,43 +3629,43 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
       "itemId": "wmlsvv6ulaqmt6vffo6",
       "originalTitle": "Andreev Reflection to Probe Momentum-Dependent Spin Polarization in Altermagnet CrSb",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.8384,
+      "method": "arxiv-search",
+      "verification": "composite",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "Andreev Reflection to Probe Momentum-Dependent Spin Polarization in Altermagnet CrSb",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
+      "candidateTitle": "Comment on \"Andreev Reflection to Probe Momentum-Dependent Spin Polarization in Altermagnet CrSb\"",
+      "currentTitle": "Comment on \"Andreev Reflection to Probe Momentum-Dependent Spin Polarization in Altermagnet CrSb\"",
+      "doi": "10.48550/arxiv.2609.25357",
+      "openAlexId": "https://openalex.org/W7214076343",
+      "authors": [
+        "Igor I. Mazin",
+        "Maxim Khodas",
+        "Boris E. Nadgorny"
+      ],
+      "year": 2026,
       "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
+      "titleScore": 0.9385,
+      "authorScore": 0.2818,
+      "yearScore": 1.0,
       "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
-      "message": "No identity-verified daily match"
+      "message": ""
     },
     {
       "itemId": "9z7op8j3wxvmt6vv0tt",
       "originalTitle": "Disorder-Induced Phase Transitions in Altermagnetic Josephson Junctions",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3837,10 +3687,7 @@
       "authorScore": 0.3571,
       "yearScore": 0.5,
       "warnings": [
-        "stored-openalex-id-title-conflict",
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "stored-openalex-id-title-conflict"
       ],
       "message": ""
     },
@@ -3872,34 +3719,37 @@
     {
       "itemId": "0lv63sskiy6mt8nb6mg",
       "originalTitle": "Interaction mediated Co existence of Altermagnetism and Topology",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "Interaction mediated Co existence of Altermagnetism and Topology",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Interaction-mediated co-existence of Altermagnetism and Topology",
+      "currentTitle": "Interaction-mediated co-existence of Altermagnetism and Topology",
+      "doi": "10.21203/rs.3.rs-11652425/v1",
+      "openAlexId": "https://openalex.org/W7204161358",
+      "authors": [
+        "Jasmin Bedow",
+        "Nitin Kaushal",
+        "Marcel Franz"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 1.0,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
+      ],
+      "message": ""
     },
     {
       "itemId": "r0l1npdds3mtau77vn",
       "originalTitle": "Spin triplet pairing by suppressing altermagnetism",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -3920,118 +3770,129 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
       "itemId": "eb5d5id9v4tmtcjw5nz",
       "originalTitle": "Supercurrent detection and manipulation",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "Supercurrent detection and manipulation of topological phase transitions in Shiba Majorana hybrid systems",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Supercurrent detection and manipulation of topological phase transitions in Shiba-Majorana hybrid systems",
+      "currentTitle": "Supercurrent detection and manipulation of topological phase transitions in Shiba-Majorana hybrid systems",
+      "doi": "10.48550/arxiv.2608.26265",
+      "openAlexId": "https://openalex.org/W7204528741",
+      "authors": [
+        "Debika Debnath",
+        "Ioannis Ioannidis",
+        "Paramita Dutta",
+        "Mircea Trif",
+        "Thore Posske"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 1.0,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [],
+      "message": ""
     },
     {
       "itemId": "3hhubbwr9gcmtck7pqh",
       "originalTitle": "Majorana signatures in an asymmetrically coupled quantum dot",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "Majorana signatures in an asymmetrically coupled quantum dot topological superconducting nanowire junction",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Majorana signatures in an asymmetrically coupled quantum dot–topological superconducting nanowire junction",
+      "currentTitle": "Majorana signatures in an asymmetrically coupled quantum dot–topological superconducting nanowire junction",
+      "doi": "10.1016/j.physb.2026.419803",
+      "openAlexId": "https://openalex.org/W7204568563",
+      "authors": [
+        "Levente Máthé",
+        "Ioan Grosu",
+        "Liviu P. Zârbo",
+        "Ionel Ţifrea"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 1.0,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
+      ],
+      "message": ""
     },
     {
       "itemId": "pot8das44wmtckjmdk",
       "originalTitle": "Multi-orbital physics in inverse Lieb lattice altermagnets",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "Multi orbital physics in inverse Lieb lattice altermagnets",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Multi-orbital physics in inverse Lieb lattice altermagnets",
+      "currentTitle": "Multi-orbital physics in inverse Lieb lattice altermagnets",
+      "doi": "10.48550/arxiv.2608.27200",
+      "openAlexId": "https://openalex.org/W7204601254",
+      "authors": [
+        "Mercè Roig",
+        "Jannik Gondolf",
+        "Andreas Kreisel",
+        "Brian Møller Andersen",
+        "Daniel F. Agterberg"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 1.0,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
+      ],
+      "message": ""
     },
     {
       "itemId": "hz5vm8e0erbmtfh7ioa",
       "originalTitle": "Switchable heavy hole/light hole spin qubit",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "Switchable heavy hole/light hole spin qubit",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Switchable heavy-hole/light-hole spin qubit",
+      "currentTitle": "Switchable heavy-hole/light-hole spin qubit",
+      "doi": "10.48550/arxiv.2608.25914",
+      "openAlexId": "https://openalex.org/W7204474687",
+      "authors": [
+        "Zoltán György",
+        "Dmitry Miserev",
+        "Jelena Klinovaja",
+        "Daniel Loss"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 1.0,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [],
+      "message": ""
     },
     {
       "itemId": "nihwhihdxxmthayhvh",
       "originalTitle": "Unconventional Floquet Quantum Spin Hall Effect in TwoDimensional Altermagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4052,7 +3913,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -4062,7 +3922,7 @@
       "originalTitle": "Absence of quasi-Majorana False Positives in Full-Shell Hybrid Nanowires",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4082,7 +3942,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -4090,34 +3949,37 @@
     {
       "itemId": "gobmkshdbsqmtjimgyw",
       "originalTitle": "Cavity-control of MBS in SC-SM heterostructures",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "Cavity control of Majorana bound states in superconductor semiconductor heterostructures",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Cavity-control of Majorana bound states in superconductor-semiconductor heterostructures",
+      "currentTitle": "Cavity-control of Majorana bound states in superconductor-semiconductor heterostructures",
+      "doi": "10.48550/arxiv.2609.00926",
+      "openAlexId": "https://openalex.org/W7206156305",
+      "authors": [
+        "Francesco Buonemani",
+        "Massimo Balmelli",
+        "Olesia Dmytruk"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 1.0,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
+      ],
+      "message": ""
     },
     {
       "itemId": "0cy13b0yby3omtjk385h",
       "originalTitle": "Inherent AM on regular hyperbolic lattices",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4137,7 +3999,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -4148,7 +4009,7 @@
       "originalTitle": "Parity-resolved quantum capacitance and quantum inductance in topological trivial and normal nanowire interferometers",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4169,8 +4030,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -4178,49 +4037,58 @@
     {
       "itemId": "jowglch74wrmu23j3bt",
       "originalTitle": "Emergent Surface Altermagnetism",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "Emergent Surface Altermagnetism",
       "currentTitle": "Emergent Surface Altermagnetism",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "doi": "10.1103/hw4l-jknk",
+      "openAlexId": "https://openalex.org/W7172527013",
+      "authors": [
+        "Anonymous",
+        "Pan Zhou",
+        "Baoru Pan",
+        "Songmin Liu",
+        "Binchang Zhou",
+        "Lizhong Sun"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 1.0,
+      "authorScore": 0.9444,
+      "yearScore": 1.0,
+      "warnings": [
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
+      ],
+      "message": ""
     },
     {
       "itemId": "0ywyxe7bkjedmu2n1nee",
       "originalTitle": "Skyrmion Qubits",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.1869,
+      "method": "arxiv-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "Higher-dimensional magnetic Skyrmions",
       "currentTitle": "Qubits2401.03773v1",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
+      "doi": "10.1007/jhep03(2025)016",
+      "openAlexId": "https://openalex.org/W4408221175",
+      "authors": [
+        "Sven Bjarke Gudnason",
+        "Stefano Bolognesi",
+        "Roberto Menta"
+      ],
+      "year": 2025,
       "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
+      "titleScore": 0.1091,
+      "authorScore": 0.4,
+      "yearScore": 0.5,
       "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": "No identity-verified daily match"
@@ -4228,25 +4096,30 @@
     {
       "itemId": "hyclygk94aumu2nbthn",
       "originalTitle": "Magnetic 2pi domain wall for tunable Majorana devices",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
+      "status": "review",
+      "confidence": 0.5006,
+      "method": "title-search",
       "verification": "unverified",
       "verified": false,
       "stage": "index",
-      "candidateTitle": "",
+      "candidateTitle": "Intrinsic second-order topological superconductors with tunable Majorana zero modes",
       "currentTitle": "Magnetic $2\\pi$ domain walls for tunable Majorana devices",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
+      "doi": "10.1103/sw5x-pqpr",
+      "openAlexId": "https://openalex.org/W7148363950",
+      "authors": [
+        "X.P. Wang",
+        "Yijie Mo",
+        "Zhi Wang",
+        "Zhigang Wu",
+        "Zhongbo Yan"
+      ],
+      "year": 2026,
       "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
+      "titleScore": 0.4928,
+      "authorScore": 0.2879,
+      "yearScore": 1.0,
       "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": "No identity-verified daily match"
     },
@@ -4255,7 +4128,7 @@
       "originalTitle": "Orientation-dependent transport in junctions formed by d-wave AM and d-wave SC",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4277,7 +4150,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -4285,34 +4157,35 @@
     {
       "itemId": "3ojb97ze73bmu3ias7p",
       "originalTitle": "Topological superconductor and Majorana fermions based on X-wave magnets",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.99,
+      "method": "title-search",
+      "verification": "exact-arxiv",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "Topological superconductors and Majorana fermions based on X wave magnets with X=p,d,f,g,i",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Topological superconductors and Majorana fermions based on $X$-wave magnets with $X=p,d,f,g,i $",
+      "currentTitle": "Topological superconductors and Majorana fermions based on $X$-wave magnets with $X=p,d,f,g,i $",
+      "doi": "10.48550/arxiv.2609.16084",
+      "openAlexId": "https://openalex.org/W7213429905",
+      "authors": [
+        "Motohiko Ezawa"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "arxiv",
+      "titleScore": 1.0,
+      "authorScore": 1.0,
+      "yearScore": 1.0,
+      "warnings": [
+        "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests"
+      ],
+      "message": ""
     },
     {
       "itemId": "7d9aa5cveskc1ujmttb",
       "originalTitle": "Altermagnetism and superconductivity: a short historical review",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4330,10 +4203,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -4341,7 +4211,7 @@
       "originalTitle": "B-type quadratic planar Hall effect as a probe of altermagnetic order",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4360,10 +4230,7 @@
       "titleScore": 1.0,
       "authorScore": 1.0,
       "yearScore": 1.0,
-      "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
-      ],
+      "warnings": [],
       "message": ""
     },
     {
@@ -4371,7 +4238,7 @@
       "originalTitle": "Chiral classical and quantum acoustics with hole-spin qubits",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4395,7 +4262,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -4437,7 +4303,7 @@
       "originalTitle": "Disorder-robust trivial Majorana-like states from smooth confinement in chiral superconducting nanowires",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4456,7 +4322,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -4464,50 +4329,54 @@
     {
       "itemId": "uguiprx7bo2k64ai6nf",
       "originalTitle": "Graphene nanoribbons as a Majorana platform",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.9028,
+      "method": "title-search",
+      "verification": "composite",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Zigzag graphene nanoribbons as a Majorana platform",
+      "currentTitle": "Zigzag graphene nanoribbons as a Majorana platform",
+      "doi": "10.1088/2633-4356/aeb102",
+      "openAlexId": "https://openalex.org/W4415333319",
+      "authors": [
+        "Ruize Ma",
+        "Michele Pizzochero",
+        "Gaurav Chaudhary"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "",
+      "titleScore": 0.9247,
+      "authorScore": 1.0,
+      "yearScore": 0.5,
+      "warnings": [],
+      "message": ""
     },
     {
       "itemId": "4mxnfzwapx6od18qjva",
       "originalTitle": "Spacetime dynamics of altermagnetic magnons",
-      "status": "unmatched",
-      "confidence": 0.0,
-      "method": "no-result",
-      "verification": "unverified",
-      "verified": false,
+      "status": "accepted",
+      "confidence": 0.88,
+      "method": "title-search",
+      "verification": "composite",
+      "verified": true,
       "stage": "index",
-      "candidateTitle": "",
-      "currentTitle": "",
-      "doi": "",
-      "openAlexId": "",
-      "authors": [],
-      "year": null,
-      "identifierMatch": "",
-      "titleScore": null,
-      "authorScore": null,
-      "yearScore": null,
-      "warnings": [
-        "title-search failed: request failed: HTTP Error 429: Too Many Requests"
+      "candidateTitle": "Spacetime Dynamics of Altermagnetic Magnons",
+      "currentTitle": "Spacetime Dynamics of Altermagnetic Magnons",
+      "doi": "10.48550/arxiv.2609.20767",
+      "openAlexId": "https://openalex.org/W7213581016",
+      "authors": [
+        "Ali Emami Kopaei",
+        "Karthik Subramaniam Eswaran",
+        "Krzysztof Wohlfeld"
       ],
-      "message": "No identity-verified daily match"
+      "year": 2026,
+      "identifierMatch": "",
+      "titleScore": 1.0,
+      "authorScore": 0.0,
+      "yearScore": 0.0,
+      "warnings": [],
+      "message": ""
     },
     {
       "itemId": "tu72b2hemwby1jdjgvb",
@@ -4538,7 +4407,7 @@
       "originalTitle": "Type-II quantum spin Hall insulator without time-reversal symmetry",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4562,7 +4431,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -4572,7 +4440,7 @@
       "originalTitle": "Coexistence and Interconversion of Multiple-Order Majorana Modes in Topological Superconductor Films with Varying Thickness",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4595,7 +4463,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -4606,7 +4473,7 @@
       "originalTitle": "Interface engineering of spin triplet Cooper pairs for spin-valve implementation",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4626,7 +4493,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -4637,7 +4503,7 @@
       "originalTitle": "Parallel Simulation of Josephson Junctions With Multiplicative Noise",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4658,7 +4524,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -4669,7 +4534,7 @@
       "originalTitle": "Scaling of qubit coherence in quantum dot based Majorana chains: Rabi and Ramsey oscillations of Majorana qubits formed by four and six quantum dots",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4687,7 +4552,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -4698,7 +4562,7 @@
       "originalTitle": "The Superconducting Talbot Effect in Phased-Array Josephson Junctions",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4716,7 +4580,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -4727,7 +4590,7 @@
       "originalTitle": "Altermagnetism in Folded Iron Chain Systems",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4749,7 +4612,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
@@ -4759,7 +4621,7 @@
       "originalTitle": "Hidden Staggered Superconducting Order in V2Se2O-Family Altermagnets",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4779,7 +4641,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "arxiv-search failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
@@ -4818,7 +4679,7 @@
       "originalTitle": "Majorana Edge-to-bound State Transition in Interferometric Superconductor Rings",
       "status": "accepted",
       "confidence": 0.995,
-      "method": "openalex-id-revalidated",
+      "method": "doi-query",
       "verification": "exact-doi",
       "verified": true,
       "stage": "index",
@@ -4846,7 +4707,6 @@
       "authorScore": 1.0,
       "yearScore": 1.0,
       "warnings": [
-        "DOI query failed: request failed: HTTP Error 429: Too Many Requests",
         "title-search failed: request failed: HTTP Error 429: Too Many Requests"
       ],
       "message": ""
